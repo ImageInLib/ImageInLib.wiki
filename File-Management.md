@@ -4,15 +4,13 @@ Two file operations has been implemented:
 * Storage of vtk file
 
 
-```
-#!c
-
+```c
 bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
 	const size_t height, unsigned char * pathPtr, VTKHeaderLines *lines, operationType operation)
 ```
 
 
-* ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **)
+* ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
 * pathPtr - location where the file will be loaded from or saved to
 * VTKHeaderLines- the structure that contains the lines which store temporarily the vtk header
@@ -20,9 +18,7 @@ bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
 
 The operationType is defined as:
 
-```
-#!c
-
+```c
 typedef enum
 {
 	LOAD_DATA_VTK = 1,
@@ -33,9 +29,7 @@ typedef enum
  
 To call the manageFile, pass the inputs to the function as shown below:
 
-```
-#!c
-
+```c
 #include "file.h" // Required!
  
 int main()
