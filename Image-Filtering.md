@@ -13,29 +13,30 @@ The aforementioned filter have been implemented in the library.
 
 ## How to apply these filters ##
 
-`void filterImage(ImageData inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,`
-	`dataType  coef, dataType  eps2, size_t numberOfTimeStep, const filterMethod method)`
+```c
+void filterImage(ImageData inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,
+dataType  coef, dataType  eps2, size_t numberOfTimeStep, const filterMethod method)
+```
 
-
-
-* inputImageData – the input [ImageData](https://bitbucket.org/imageprocessors/imageinlib/wiki/ImageData%20structure) that contains the input image to be filtered
+* inputImageData – the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure) that contains the input image to be filtered
 * filterMethod - the structure that contains the various types of filters implemented in the library
 * FilterParameters – a struct that stores parameters needed for filteration:
 
-
-`typedef enum`
-`{`
-        	`LINEAR_HEATEQUATION_EXPLICIT = 1,`
-        	`LINEAR_HEATEQUATION_IMPLICIT,`
-        	`NONLINEAR_HEATEQUATION_EXPLICIT,`
-        	`NONLINEAR_HEATEQUATION_IMPLICIT,`
-        	`MEAN_CURVATURE_FILTER,`
-        	`GEODESIC_MEAN_CURVATURE_FILTER`
-`} filterMethod;`
+```c
+typedef enum
+{
+        	LINEAR_HEATEQUATION_EXPLICIT = 1,
+        	LINEAR_HEATEQUATION_IMPLICIT,
+        	NONLINEAR_HEATEQUATION_EXPLICIT,
+        	NONLINEAR_HEATEQUATION_IMPLICIT,
+        	MEAN_CURVATURE_FILTER,
+        	GEODESIC_MEAN_CURVATURE_FILTER
+} filterMethod;
+```
 
 The filterParameters is defined as:
 
-```
+```c
 typedef struct
 {
    	dataType timeStepSize; //size of time step
@@ -55,13 +56,11 @@ typedef struct
 
 
 
-Read more about [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
  
 To call the filterImage, pass the inputs to the function as shown below:
 
-```
-#!c
-
+```c
 #include "filtering.h" // Required!
  
 int main()
