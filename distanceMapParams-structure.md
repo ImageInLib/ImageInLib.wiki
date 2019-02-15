@@ -8,3 +8,5 @@ typedef struct
 	dataType tolerance;
 }distanceMapParams;
 ```
+
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
