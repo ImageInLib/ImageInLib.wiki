@@ -60,11 +60,11 @@ int main()
 
 ## Example of solid sphere on helix ##
 
-![solid sphere on helix.png](https://bitbucket.org/repo/7EGgxAR/images/3399525502-solid%20sphere%20on%20helix.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/solid%20sphere%20on%20helix.png)
 
 ## Example of cuboid on circle ##
 
-![cuboid on circle.png](https://bitbucket.org/repo/7EGgxAR/images/2958652217-cuboid%20on%20circle.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/cuboid%20on%20circle.png)
 
 ## References ##
 
