@@ -45,7 +45,8 @@ The transformation method transformationMethod struct is defined as:
 To perform transformation, the set inputs are passed to the function transformImage
 
 
-```#include "transformation.h" // Required!
+```c
+#include "transformation.h" // Required!
 
 int main()
 {
@@ -57,7 +58,8 @@ int main()
 	//.....
 
 	return 0;
-}```
+}
+```
 
 ## Example Result of Image Transformation ##
 
