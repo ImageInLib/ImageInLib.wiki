@@ -19,9 +19,9 @@ In addition, the transformation is calculated from the [centroid or geometric ce
 void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)
 ```
 
-* image - the input [ImageData](https://bitbucket.org/imageprocessors/imageinlib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
-* outputTransformedImage – the resultant transformed image (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **)
-* affineTransformParameters – [affineTransformParameters](https://bitbucket.org/imageprocessors/imageinlib/wiki/affineTransformParameters%20structure) containing the parameters needed for transformation:
+* image - the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
+* outputTransformedImage – the resultant transformed image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* affineTransformParameters – [affineTransformParameters](https://github.com/ImageInLib/ImageInLib/wiki/affineTransformParameters%20structure) containing the parameters needed for transformation:
 * transformationMethod – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
 
 The affineTransformParameters  struct is defined as:
@@ -41,7 +41,7 @@ typedef struct
 ```
 
 
-* translation, scaling and rotation are of structure [Point3D](https://bitbucket.org/imageprocessors/imageinlib/wiki/Point3D%20structure).
+* translation, scaling and rotation are of structure [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure).
 
 The transformation method transformationMethod struct is defined as:
 
