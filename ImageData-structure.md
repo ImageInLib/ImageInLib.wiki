@@ -8,3 +8,5 @@ typedef struct {
 	dataType **imageDataPtr; // Image Data Containers
 } ImageData;
 ```
+
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
