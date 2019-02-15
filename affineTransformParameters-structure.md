@@ -16,6 +16,4 @@ typedef struct
 * centroid[3] – centroid array with mean centers for x, y, z directions
 * imageBackground – image background to fill during transformation process
 
-Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
-
-Read more about [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D-structure).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) and [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D-structure).
