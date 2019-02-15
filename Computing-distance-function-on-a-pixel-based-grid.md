@@ -25,19 +25,17 @@ void computeDistanceMap(void **outputDistanceData, void **inputImageData, const 
 ```
 
 
-* outputDistanceData – an initially empty 3D container that will contain the calculated distance function output (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **)
-* inputImageData – an 3D input which we calculate the distance function for. Must be a valid image data (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **)
+* outputDistanceData – an initially empty 3D container that will contain the calculated distance function output (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* inputImageData – an 3D input which we calculate the distance function for. Must be a valid image data (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
-* distParams - [distanceMapParams](https://bitbucket.org/imageprocessors/imageinlib/wiki/distanceMapParams%20structure) containing the parameters needed for distance map calculation
+* distParams - [distanceMapParams](https://github.com/ImageInLib/ImageInLib/wiki/distanceMapParams%20structure) containing the parameters needed for distance map calculation
 * distanceMapMethod – the distance function method to use to compute the distance functions
 
 
 And the distanceMapMethod is a enum defined as:
 
 
-```
-#!c
-
+```c
 typedef enum
 {
    	FAST_SWEEP = 1,
@@ -50,9 +48,7 @@ typedef enum
 To use any of the defined distance function method, pass the selected names as an input to compute distance function as shown below.
 
 
-```
-#!c
-
+```c
 #include "distanceMaps.h" // Required!
 
 int main()
@@ -69,11 +65,7 @@ int main()
 ```
 
 The calculated distance functions are saved in 
-```
-#!c
-outputDistanceData 
-```
-and can be stored as a .vtk file (read more in [File Management](https://bitbucket.org/imageprocessors/imageinlib/wiki/File%20Management)) and viewed using an external vtk viewer program or can be used as an input to another function.
+`outputDistanceData` and can be stored as a .vtk file (read more in [File Management](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management)) and viewed using an external vtk viewer program or can be used as an input to another function.
 
 ## Example Result (Images) of computed distance function ##
 
