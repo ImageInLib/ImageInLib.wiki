@@ -12,12 +12,8 @@ In addition, the transformation is calculated from the [centroid or geometric ce
 
 ## How to Affine transform an image ##
 
+`void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)`
 
-```
-#!c
-
-void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)
-```
 
 * image - the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
 * outputTransformedImage – the resultant transformed image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
@@ -26,57 +22,42 @@ void transformImage(ImageData image, void ** outputTransformedImage, affineTrans
 
 The affineTransformParameters  struct is defined as:
 
-
-```
-#!c
-
-typedef struct
-{
-	Point3D translation;
-	Point3D scaling;
-	Point3D rotation;
-	dataType centroid[3];
-	dataType imageBackground;
-} affineTransformParameters;
-```
+`typedef struct`
+`{`
+	`Point3D translation;`
+	`Point3D scaling;`
+	`Point3D rotation;`
+	`dataType centroid[3];`
+	`dataType imageBackground;`
+`} affineTransformParameters;`
 
 
 * translation, scaling and rotation are of structure [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure).
 
 The transformation method transformationMethod struct is defined as:
 
-
-```
-#!c
-
-typedef enum
-{
-	FORWARD_TRANSFORM = 1,
-	INVERSE_TRANSFORM
-} transformationMethod;
-```
-
+`typedef enum`
+`{`
+	`FORWARD_TRANSFORM = 1,`
+	`INVERSE_TRANSFORM`
+`} transformationMethod;`
 
 To perform transformation, the set inputs are passed to the function transformImage
 
 
-```
-#!c
+`#include "transformation.h" // Required!`
 
-#include "transformation.h" // Required!
+`int main()`
+`{`
+	`// Preparation of input`
+	`//.....`
+	`// Calls function to transform`
+	`transformImage(imageData, outputTransformedImage, affineTransformParam, FORWARD_TRANSFORM);`
+	`// store Results or use them in another function`
+	`//.....`
 
-int main()
-{
-	// Preparation of input
-	//.....
-	// Calls function to transform
-	transformImage(imageData, outputTransformedImage, affineTransformParam, FORWARD_TRANSFORM);
-	// store Results or use them in another function
-	//.....
-
-	return 0;
-}
-```
+	`return 0;`
+`}`
 
 ## Example Result of Image Transformation ##
 
