@@ -1,5 +1,4 @@
-```
-#!c
+```c
 
 typedef struct
 {
@@ -10,7 +9,6 @@ typedef struct
 	dataType imageBackground;
 } affineTransformParameters;
 ```
-
 
 * translation – a struct that stores the translation for x, y, z directions
 * scaling – a struct that stores the scaling for x, y, z directions
