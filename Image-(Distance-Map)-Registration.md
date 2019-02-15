@@ -64,7 +64,7 @@ return 0;
 
 The fixed (red) and moving (green) images respectively and the registered (blue) image on the right.
 
-![registration.png](https://bitbucket.org/repo/7EGgxAR/images/3963531565-registration.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/registration.png)
 
 ## References ##
 
