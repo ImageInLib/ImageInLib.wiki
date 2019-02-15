@@ -23,20 +23,15 @@ The aforementioned filter have been implemented in the library.
 * FilterParameters – a struct that stores parameters needed for filteration:
 
 
-```
-#!c
-
-typedef enum
-{
-        	LINEAR_HEATEQUATION_EXPLICIT = 1,
-        	LINEAR_HEATEQUATION_IMPLICIT,
-        	NONLINEAR_HEATEQUATION_EXPLICIT,
-        	NONLINEAR_HEATEQUATION_IMPLICIT,
-        	MEAN_CURVATURE_FILTER,
-        	GEODESIC_MEAN_CURVATURE_FILTER
-} filterMethod;
-
-```
+`typedef enum`
+`{`
+        	`LINEAR_HEATEQUATION_EXPLICIT = 1,`
+        	`LINEAR_HEATEQUATION_IMPLICIT,`
+        	`NONLINEAR_HEATEQUATION_EXPLICIT,`
+        	`NONLINEAR_HEATEQUATION_IMPLICIT,`
+        	`MEAN_CURVATURE_FILTER,`
+        	`GEODESIC_MEAN_CURVATURE_FILTER`
+`} filterMethod;`
 
 The filterParameters is defined as:
 
