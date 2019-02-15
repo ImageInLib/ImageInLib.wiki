@@ -8,16 +8,14 @@ These 3D shapes have been implemented in the library.
 
 ## How to generate any of these shapes ##
 
-```
-#!c
-
+```c
 void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3D center, Point3D blockCorner, dataType *fillBlockDimension, size_t length, size_t width, size_t height, dataType sphereRadius, dataType smallRadius, dataType fillValue, shapeType method)
 ```
 
 * inputDataPtr– pointer to 3D array that will contain the 3D shape to be generated
 * outputDataPtr- pointer to location where the shape generated will be saved
-* center–  a [Point3D](https://bitbucket.org/imageprocessors/imageinlib/wiki/Point3D%20structure) that stores centers of the shape
-* Point3D blockCorner– a [Point3D](https://bitbucket.org/imageprocessors/imageinlib/wiki/Point3D%20structure) that stores corners of the cuboid
+* center–  a [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure) that stores centers of the shape
+* Point3D blockCorner– a [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure) that stores corners of the cuboid
 * fillBlockDimension – pointer to block dimension to fill within - {Length, Width, Height}
 * length - length of the 3D array that will contain the 3D shape
 * width - width of the 3D array that will contain the 3D shape
@@ -27,9 +25,7 @@ void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3
 * fillValue - shape intensity value
 * method - type shape to be generated
 
-```
-#!c
-
+```c
 typedef enum
 {
 	SPHERE = 1,
@@ -40,13 +36,11 @@ typedef enum
 
 ```
 
-Read more about [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
  
 To call the generateShape, pass the inputs to the function generateShape
 
-```
-#!c
-
+```c
 #include "src/shapeGeneration.h.h" // Required!
  
 int main()
