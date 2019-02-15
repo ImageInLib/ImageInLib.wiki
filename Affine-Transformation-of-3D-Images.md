@@ -70,7 +70,7 @@ int main()
 
 The original (green) compared with transformed (red) images respectively.
 
-![transfImage.png](https://bitbucket.org/repo/7EGgxAR/images/3371915780-transfImage.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/transfImage.png)
 
 ## References ##
 
