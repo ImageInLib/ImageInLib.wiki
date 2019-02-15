@@ -12,16 +12,16 @@ void calcMeanShape(void **meanShapeOutput, Shapes * inputShapes, size_t height, 
 ```
 
 * meanShapeOutput – the resultant computed mean shape from the set of shapes.
-* inputShapes – input pointer to [Shape](https://bitbucket.org/imageprocessors/imageinlib/wiki/shapeContainer)that stores the set of shapes we wish to find their mean shape.
+* inputShapes – input pointer to [Shape](https://github.com/ImageInLib/ImageInLib/wiki/shapeContainer)that stores the set of shapes we wish to find their mean shape.
 * Image data dimension (3D) which comprises the following: height, length and width
 * numShapes - the number of shapes in the set.
-* [shapeAnalysisParameters](https://bitbucket.org/imageprocessors/imageinlib/wiki/shapeAnalysisparameters) – a struct that stores parameters needed during calculation of mean shape:
+* [shapeAnalysisParameters](https://github.com/ImageInLib/ImageInLib/wiki/shapeAnalysisparameters) – a struct that stores parameters needed during calculation of mean shape:
 
-Read more about [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
 Note that they should have same dimension!
 
-The shapeAnalysisParameters is defined as [shapeAnalysisParameters](https://bitbucket.org/imageprocessors/imageinlib/wiki/shapeAnalysisparameters):
+The shapeAnalysisParameters is defined as [shapeAnalysisParameters](https://github.com/ImageInLib/ImageInLib/wiki/shapeAnalysisparameters):
 
 To call the calcMeanShape, pass the inputs to the function calcMeanShape:
 
@@ -51,14 +51,14 @@ On the left is a set of shapes we want to find the mean and on the right is the 
 void estimateSimilarShape(Shapes * inputShapes, void **shapeToEstimate, shapeAnalysisParameters shapeParam, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
 ```
 
-* inputShapes – input pointer to [Shape](https://bitbucket.org/imageprocessors/imageinlib/wiki/shapeContainer) that stores the set of shapes we wish to estimate from.
+* inputShapes – input pointer to [Shape](https://github.com/ImageInLib/ImageInLib/wiki/shapeContainer) that stores the set of shapes we wish to estimate from.
 * shapeToEstimate – input shape that we wish to estimate from inputShapes.
 * pcaThreshold – threshold cumulative energy to select subset of the eigenvalues used to select the subset of the eigenvectors i.e. >= threshold
 * numShapes - the number of shapes in the set.
-* [shapeAnalysisParameters](https://bitbucket.org/imageprocessors/imageinlib/wiki/shapeAnalysisparameters)– a struct that stores parameters needed during calculation of mean shape
+* [shapeAnalysisParameters](https://github.com/ImageInLib/ImageInLib/wiki/shapeAnalysisparameters)– a struct that stores parameters needed during calculation of mean shape
 * Image data dimension (3D) which comprises the following: height, length and width.
 
-The shapeToEstimate is  [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType). It also the output which has been estimated. 
+The shapeToEstimate is  [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType). It also the output which has been estimated. 
 
 Note that they should have same dimension!
 
