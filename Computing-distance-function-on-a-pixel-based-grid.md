@@ -20,9 +20,7 @@ An overview of the distance function methods according to their classification
 ## How to compute distance ##
 
 
-```
-#!c
-
+```c
 void computeDistanceMap(void **outputDistanceData, void **inputImageData, const size_t imageLength, const size_t imageWidth, const size_t imageHeight, distanceMapParams distParams, distanceMapMethod method)
 ```
 
