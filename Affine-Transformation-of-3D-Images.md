@@ -12,7 +12,9 @@ In addition, the transformation is calculated from the [centroid or geometric ce
 
 ## How to Affine transform an image ##
 
-`void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)`
+```c
+void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)
+```
 
 
 * image - the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
@@ -22,27 +24,30 @@ In addition, the transformation is calculated from the [centroid or geometric ce
 
 The affineTransformParameters  struct is defined as:
 
-`typedef struct`
-`{`
-	`Point3D translation;`
-	`Point3D scaling;`
-	`Point3D rotation;`
-	`dataType centroid[3];`
-	`dataType imageBackground;`
-`} affineTransformParameters;`
-
+```c
+typedef struct
+{
+	Point3D translation;
+	Point3D scaling;
+	Point3D rotation;
+	dataType centroid[3];
+	dataType imageBackground;
+} affineTransformParameters;
+```
 
 * translation, scaling and rotation are of structure [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure).
 
 The transformation method transformationMethod struct is defined as:
 
-```typedef enum```
-```{```
-	```FORWARD_TRANSFORM = 1,```
-	```INVERSE_TRANSFORM```
-```} transformationMethod;```
+```c
+typedef enum
+{
+	FORWARD_TRANSFORM = 1,
+	INVERSE_TRANSFORM
+} transformationMethod;
+```
 
-To perform transformation, the set inputs are passed to the function transformImage
+To perform transformation, the set inputs are passed to the function `transformImage`
 
 
 ```c
