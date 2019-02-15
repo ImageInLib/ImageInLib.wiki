@@ -43,7 +43,7 @@ int main()
 
 On the left is a set of shapes we want to find the mean and on the right is the mean shape calculated
 
-![meanShapes.png](https://bitbucket.org/repo/7EGgxAR/images/4025893514-meanShapes.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/meanShapes.png)
 
 # How to estimate a shape from a set of shapes #
 
