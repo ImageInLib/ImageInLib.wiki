@@ -91,11 +91,11 @@ int main()
 
 ## Example of  3D sphere with six symmetric hole before application of SUBSURF segmentation model ##
 
-![3D sphere with six symmetric hole.png](https://bitbucket.org/repo/7EGgxAR/images/44986536-3D%20sphere%20with%20six%20symmetric%20hole.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/3D%20sphere%20with%20six%20symmetric%20hole.png)
 
 ## Example of  3D sphere with six symmetric hole after application of SUBSURF segmentation model ##
 
-![3D sphere with six symmetric hole after 50 subsurf seg time steps.png](https://bitbucket.org/repo/7EGgxAR/images/3012160297-3D%20sphere%20with%20six%20symmetric%20hole%20after%2050%20subsurf%20seg%20time%20steps.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/3D%20sphere%20with%20six%20symmetric%20hole%20after%2050%20subsurf%20seg%20time%20steps.png)
 
 ## References ##
 
