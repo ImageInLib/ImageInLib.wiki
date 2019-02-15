@@ -6,15 +6,15 @@ ImageInLib is a library created by the [ImageInLife](http://imageinlife.eu) team
 
 The following image processing techniques have been implemented in the library:
 
-* [Affine transformation](https://bitbucket.org/imageprocessors/imageinlib/wiki/Affine%20Transformation%20of%203D%20Images)
-* [Distance functions](https://bitbucket.org/imageprocessors/imageinlib/wiki/Computing%20distance%20function%20on%20a%20pixel-based%20grid)
-* [File management](https://bitbucket.org/imageprocessors/imageinlib/wiki/File%20Management)
-* [Image (Distance map) registration](https://bitbucket.org/imageprocessors/imageinlib/wiki/Image%20(Distance%20Map)%20Registration)
-* [Image filtering](https://bitbucket.org/imageprocessors/imageinlib/wiki/Image%20Filtering)
-* [Image segmentation](https://bitbucket.org/imageprocessors/imageinlib/wiki/Image%20Segmentation)
-* [Noise generation](https://bitbucket.org/imageprocessors/imageinlib/wiki/Noise%20Generation)
-* [Shape generation](https://bitbucket.org/imageprocessors/imageinlib/wiki/Noise%20Generation)
-* [Statistical shape analysis](https://bitbucket.org/imageprocessors/imageinlib/wiki/Statistical%20Shape%20Analysis)
+* [Affine transformation](https://github.com/ImageInLib/ImageInLib/wiki/Affine%20Transformation%20of%203D%20Images)
+* [Distance functions](https://github.com/ImageInLib/ImageInLib/wiki/Computing%20distance%20function%20on%20a%20pixel-based%20grid)
+* [File management](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management)
+* [Image (Distance map) registration](https://github.com/ImageInLib/ImageInLib/wiki/Image%20(Distance%20Map)%20Registration)
+* [Image filtering](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Filtering)
+* [Image segmentation](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)
+* [Noise generation](https://github.com/ImageInLib/ImageInLib/wiki/Noise%20Generation)
+* [Shape generation](https://github.com/ImageInLib/ImageInLib/wiki/Noise%20Generation)
+* [Statistical shape analysis](https://github.com/ImageInLib/ImageInLib/wiki/Statistical%20Shape%20Analysis)
 
 All the implementations are for **3D data** and uses the **C** language. To use various functionalities please visit their respective pages.
 
