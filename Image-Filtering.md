@@ -13,13 +13,9 @@ The aforementioned filter have been implemented in the library.
 
 ## How to apply these filters ##
 
+`void filterImage(ImageData inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,`
+	`dataType  coef, dataType  eps2, size_t numberOfTimeStep, const filterMethod method)`
 
-```
-#!c
-
-void filterImage(ImageData inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,
-	dataType  coef, dataType  eps2, size_t numberOfTimeStep, const filterMethod method)
-```
 
 
 * inputImageData – the input [ImageData](https://bitbucket.org/imageprocessors/imageinlib/wiki/ImageData%20structure) that contains the input image to be filtered
