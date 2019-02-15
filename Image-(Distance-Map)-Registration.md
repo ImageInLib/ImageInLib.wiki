@@ -3,25 +3,21 @@ Registration is the determination of the geometrical transformation that aligns 
 ## How to perform Image registration ##
 
 
-```
-#!c
-
+```c
 void imageRegistration(void **movingImage, void **fixedImage, void **registeredImage, const size_t imageHeight, const size_t imageLength, const size_t imageWidth, registrationParams params, optimizationMethod optimization)
 ```
 
 
-* fixedImage – the image that is registered to (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **). 
-* movingImage – the image that is to be registered to the fixedImage (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **).
-* registeredImage – the resultant image after registering the movingImage to the fixedImage (defined as [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType) **).
+* fixedImage – the image that is registered to (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **). 
+* movingImage – the image that is to be registered to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
+* registeredImage – the resultant image after registering the movingImage to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * Image data dimension (3D) which comprises the following: height, length and width
 * registrationParams – registration parameters
 * optimizationMethod - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
 
 The registrationParams is defined as :
 
-```
-#!c
-
+```c
 typedef struct
 {
 	dataType tolerance; // Acceptable tolerance for Energy function
@@ -39,9 +35,7 @@ typedef struct
 
 And the optimizationMethod is defined as:
 
-```
-#!c
-
+```c
 typedef enum
 {
 	GRADIENT_DESCENT = 1,
@@ -51,9 +45,7 @@ typedef enum
 
 And the call to the registration function is made in the following way:
 
-```
-#!c
-
+```c
 #include "registration.h" // Required!
 
 int main()
