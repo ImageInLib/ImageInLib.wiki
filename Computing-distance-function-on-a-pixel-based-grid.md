@@ -71,7 +71,7 @@ The calculated distance functions are saved in
 
 A sphere object with the distance map (distance represented by changing intensity from its surface.
 
-![distMap.png](https://bitbucket.org/repo/7EGgxAR/images/1151204862-distMap.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/distMap.png)
 
 ## References ##
 
