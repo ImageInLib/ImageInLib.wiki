@@ -7,15 +7,13 @@ However, only SUBSURF segmentation model has been implemented in the library.
 
 ## How to apply the SUBSURF segmentation model ##
 
-```
-#!c
-
+```c
 void segmentImage(ImageData inputImageData, SegParameters segParameters, FilterParameters explicit_lhe_Parameters, Point3D * centers, size_t no_of_centers, unsigned char * outputPathPtr, const segmentationMethod model)
 ```
 
-* inputImageData – input [ImageData](https://bitbucket.org/imageprocessors/imageinlib/wiki/ImageData%20structure) that contains the input image to be segmented
+* inputImageData – input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure) that contains the input image to be segmented
 * SegParameters - the structure that contains the parameters used for segmentation
-* centers - a [Point3D](https://bitbucket.org/imageprocessors/imageinlib/wiki/Point3D%20structure) pointer contains 3D centers
+* centers - a [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure) pointer contains 3D centers
 * size_t no_of_centers - number of centers for objects to be segmented. If only one object is needed to be segmented, then no_of_centers is just one.
 * outputPathPtr - pointer path to location where the segmentation result (s) will be saved
 * segmentationMethod - the segmentation model to apply
@@ -23,9 +21,7 @@ void segmentImage(ImageData inputImageData, SegParameters segParameters, FilterP
 
 The SegParameters is defined as:
 
-```
-#!c
-
+```c
 typedef struct
 {
    	size_t maxNoGSIteration; // Maximum number of Gauss-Seidel iterations
@@ -44,9 +40,7 @@ typedef struct
  
 The filterParameters is defined as:
 
-```
-#!c
-
+```c
 typedef struct
 {
    	dataType timeStepSize; // size of time step
@@ -66,23 +60,19 @@ typedef struct
 The segmentationMethod is defined as:
 typedef enum
 
-```
-#!c
-
+```c
 typedef struct
 {
     GSUBSURF_MODEL = 1,
     GSUBSURF_ATLAS_MODEL
 } segmentationMethod;
 ```
-Read more about [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
 To call the filterImage, pass the inputs to the function segmentImage
 
-```
-#!c
-
-#include "src/segmentation.h" // Required!
+```c
+#include "segmentation.h" // Required!
  
 int main()
 {
