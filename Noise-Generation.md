@@ -50,11 +50,11 @@ int main()
 
 2D slice of sphere before addition of salt and pepper noise
 
-![2D slice of sphere before addition of salt and pepper noise.png](https://bitbucket.org/repo/7EGgxAR/images/1785200930-2D%20slice%20of%20sphere%20before%20addition%20of%20salt%20and%20pepper%20noise.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/2D%20slice%20of%20sphere%20before%20addition%20of%20salt%20and%20pepper%20noise.png)
 
 2D slice of sphere after addition of salt and pepper noise
 
-![2D slice of sphere with salt and pepper noise.png](https://bitbucket.org/repo/7EGgxAR/images/2938566356-2D%20slice%20of%20sphere%20with%20salt%20and%20pepper%20noise.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/2D%20slice%20of%20sphere%20with%20salt%20and%20pepper%20noise.png)
 
 ## References ##
 
