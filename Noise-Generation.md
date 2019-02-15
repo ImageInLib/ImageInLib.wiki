@@ -8,9 +8,7 @@ The aforesaid types of noise have been implemented in the library.
 
 ## How to generate any of these types of noise ##
 
-```
-#!c
-
+```c
 void addNoiseToImage(dataType ** array3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType density, const noiseType method)
 ```
 
@@ -21,9 +19,7 @@ void addNoiseToImage(dataType ** array3DPtr, const size_t xDim, const size_t yDi
 * density – constant which determines the intensity of the noise to be added
 * method - this specifies the type noise to be added
 
-```
-#!c
-
+```c
 typedef enum
 {
 	SALT_AND_PEPPER = 1,
@@ -31,14 +27,12 @@ typedef enum
 	MULTIPLICATIVE_NOISE = 3
 } noiseType;
 ```
-Read more about [dataType](https://bitbucket.org/imageprocessors/imageinlib/wiki/dataType).
+Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
 To call the addNoiseToImage, pass the inputs to the function as shown below:
 
-```
-#!c
-
-#include "src/noiseGeneration.h" // Required!
+```c
+#include "noiseGeneration.h" // Required!
  
 int main()
 {
