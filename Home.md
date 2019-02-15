@@ -19,7 +19,3 @@ The following image processing techniques have been implemented in the library:
 All the implementations are for **3D data** and uses the **C** language. To use various functionalities please visit their respective pages.
 
 Have fun!
-
-**This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No. 721537**
-
-![horizon.jpg](https://bitbucket.org/repo/7EGgxAR/images/2504013565-horizon.jpg)
