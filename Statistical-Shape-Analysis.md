@@ -7,9 +7,7 @@ We have the above implementations of shape analysis in the library for a set of 
 
 # How to compute mean shape for a set of shapes #
 
-```
-#!c
-
+```c
 void calcMeanShape(void **meanShapeOutput, Shapes * inputShapes, size_t height, size_t length, size_t width, size_t numShapes, shapeAnalysisParameters params)
 ```
 
@@ -27,10 +25,8 @@ The shapeAnalysisParameters is defined as [shapeAnalysisParameters](https://bitb
 
 To call the calcMeanShape, pass the inputs to the function calcMeanShape:
 
-```
-#!c
-
-#include "src/statistics.h" // Required!
+```c
+#include "statistics.h" // Required!
 
 int main()
 {
@@ -51,9 +47,7 @@ On the left is a set of shapes we want to find the mean and on the right is the 
 
 # How to estimate a shape from a set of shapes #
 
-```
-#!c
-
+```c
 void estimateSimilarShape(Shapes * inputShapes, void **shapeToEstimate, shapeAnalysisParameters shapeParam, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
 ```
 
@@ -70,10 +64,8 @@ Note that they should have same dimension!
 
 To call the estimateSimilarShape, pass the inputs to the function as shown below:
 
-```
-#!c
-
-#include "src/statistics.h" // Required!
+```c
+#include "statistics.h" // Required!
 
 int main()
 {
