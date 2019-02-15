@@ -3,12 +3,10 @@ Two file operations has been implemented:
 * Loading of vtk file
 * Storage of vtk file
 
-
 ```c
 bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
 	const size_t height, unsigned char * pathPtr, VTKHeaderLines *lines, operationType operation)
 ```
-
 
 * ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
