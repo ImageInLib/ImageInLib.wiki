@@ -80,11 +80,11 @@ int main()
 
 2D slice of sphere with salt and pepper noise
 
-![2D slice of sphere with salt and pepper noise.png](https://bitbucket.org/repo/7EGgxAR/images/1238098861-2D%20slice%20of%20sphere%20with%20salt%20and%20pepper%20noise.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/2D%20slice%20of%20sphere%20with%20salt%20and%20pepper%20noise.png)
 
 2D slice of sphere after filteration using regularized Perona-Malik filter
 
-![2D slice of sphere after filteration.png](https://bitbucket.org/repo/7EGgxAR/images/2274991538-2D%20slice%20of%20sphere%20after%20filteration.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/2D%20slice%20of%20sphere%20after%20filteration.png)
 
 ## References ##
 
