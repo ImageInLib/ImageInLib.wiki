@@ -1,9 +1,6 @@
 The ImageData struct is defined as:
 
-
-```
-#!c
-
+```c
 typedef struct {
 	// Image Dimensions
 	size_t height, length, width; // Absolute Dimension
