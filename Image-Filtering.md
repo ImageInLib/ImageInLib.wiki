@@ -35,7 +35,6 @@ The aforementioned filter have been implemented in the library.
 
 The filterParameters is defined as:
 
-
 ```
 #!c
 
