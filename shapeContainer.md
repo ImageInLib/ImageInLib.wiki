@@ -1,6 +1,4 @@
-```
-#!c
-
+```c
 // Shapes Container
 typedef struct {
 	// Shapes
