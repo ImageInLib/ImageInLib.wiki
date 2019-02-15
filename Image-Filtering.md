@@ -36,8 +36,6 @@ The aforementioned filter have been implemented in the library.
 The filterParameters is defined as:
 
 ```
-#!c
-
 typedef struct
 {
    	dataType timeStepSize; //size of time step
