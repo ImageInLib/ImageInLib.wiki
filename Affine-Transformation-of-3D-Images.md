@@ -36,16 +36,16 @@ The affineTransformParameters  struct is defined as:
 
 The transformation method transformationMethod struct is defined as:
 
-`typedef enum`
-`{`
-	`FORWARD_TRANSFORM = 1,`
-	`INVERSE_TRANSFORM`
-`} transformationMethod;`
+```typedef enum```
+```{```
+	```FORWARD_TRANSFORM = 1,```
+	```INVERSE_TRANSFORM```
+```} transformationMethod;```
 
 To perform transformation, the set inputs are passed to the function transformImage
 
 
-`#include "transformation.h" // Required!
+```#include "transformation.h" // Required!
 
 int main()
 {
@@ -57,7 +57,7 @@ int main()
 	//.....
 
 	return 0;
-}`
+}```
 
 ## Example Result of Image Transformation ##
 
