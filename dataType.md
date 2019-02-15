@@ -1,9 +1,6 @@
 The dataType can either be of single or double precision as it is set in the library.
 
-```
-#!c
-
-
+```c
 #ifndef USE_DOUBLE_PRECISION
 typedef float dataType;
 #else
