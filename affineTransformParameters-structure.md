@@ -17,4 +17,5 @@ typedef struct
 * imageBackground – image background to fill during transformation process
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
+
 Read more about [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D-structure).
