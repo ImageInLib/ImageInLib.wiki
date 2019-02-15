@@ -1,8 +1,6 @@
 The shapeAnalysisParameters is defined as:
 
-```
-#!c
-
+```c
 typedef struct
 {
 	registrationParams regParams; // struct for registration parameters
