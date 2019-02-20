@@ -13,7 +13,7 @@ The following image processing techniques have been implemented in the library:
 * [Image filtering](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Filtering)
 * [Image segmentation](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)
 * [Noise generation](https://github.com/ImageInLib/ImageInLib/wiki/Noise%20Generation)
-* [Shape generation](https://github.com/ImageInLib/ImageInLib/wiki/Noise%20Generation)
+* [Shape generation](https://github.com/ImageInLib/ImageInLib/wiki/Shape-Generation)
 * [Statistical shape analysis](https://github.com/ImageInLib/ImageInLib/wiki/Statistical%20Shape%20Analysis)
 
 All the implementations are for **3D data** and uses the **C** language. To use various functionalities please visit their respective pages.
