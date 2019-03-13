@@ -5,7 +5,7 @@ Two file operations has been implemented:
 
 ```c
 bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
-	const size_t height, unsigned char * pathPtr, VTKHeaderLines *lines, operationType operation)
+	const size_t height, unsigned char * pathPtr, VTKHeaderLines *lines, operationType operation, loadDataType dType, storageFlags flags
 ```
 
 * ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
@@ -13,6 +13,8 @@ bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
 * pathPtr - location where the file will be loaded from or saved to
 * VTKHeaderLines- the structure that contains the lines which store temporarily the vtk header
 * operation - the operation types indicates whether the operation will be loading or storage
+* loadDataType - option for writing or storing data as either binary or Ascii.
+* storageFlags - determines what file mode operation to use when writing the file and whether to revert bytes when writing the data
 
 The operationType is defined as:
 
@@ -20,11 +22,28 @@ The operationType is defined as:
 typedef enum
 {
 	LOAD_DATA_VTK = 1,
-	STORE_DATA_VTK
+	LOAD_DATA_RAW,
+	STORE_DATA_VTK,
+	STORE_DATA_RAW
 } operationType;
 
 ```
- 
+The storageFlags is defnied as:
+
+```c
+typedef struct {
+	bool revertDataBytes;
+	bool appendToFile;
+} storageFlags;
+```
+And loadDataType as:
+
+```c
+typedef enum {
+	BINARY_DATA = 1,
+	ASCII_DATA
+} loadDataType;
+```
 To call the manageFile, pass the inputs to the function as shown below:
 
 ```c
