@@ -8,7 +8,7 @@ We have the above implementations of shape analysis in the library for a set of 
 # How to compute mean shape for a set of shapes #
 
 ```c
-void calcMeanShape(void **meanShapeOutput, Shapes * inputShapes, size_t height, size_t length, size_t width, size_t numShapes, shapeAnalysisParameters params)
+void calcMeanShape(dataType **, Shapes *shapes, size_t height, size_t length, size_t width, size_t numShapes, shapeAnalysisParameters params)
 ```
 
 * meanShapeOutput – the resultant computed mean shape from the set of shapes.
@@ -48,7 +48,7 @@ On the left is a set of shapes we want to find the mean and on the right is the 
 # How to estimate a shape from a set of shapes #
 
 ```c
-void estimateSimilarShape(Shapes * inputShapes, void **shapeToEstimate, shapeAnalysisParameters shapeParam, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
+void estimateSimilarShape(Shapes * inputShapes, dataType **, shapeAnalysisParameters shapeParam, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
 ```
 
 * inputShapes – input pointer to [Shape](https://github.com/ImageInLib/ImageInLib/wiki/shapeContainer) that stores the set of shapes we wish to estimate from.
