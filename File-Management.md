@@ -1,7 +1,7 @@
 Two file operations has been implemented:
 
-* Loading of vtk file
-* Storage of vtk file
+* Loading of vtk and raw files
+* Storage of vtk and raw files
 
 ```c
 bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
