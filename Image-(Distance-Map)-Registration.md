@@ -4,7 +4,7 @@ Registration is the determination of the geometrical transformation that aligns 
 
 
 ```c
-void imageRegistration(void **movingImage, void **fixedImage, void **registeredImage, const size_t imageHeight, const size_t imageLength, const size_t imageWidth, registrationParams params, optimizationMethod optimization)
+void imageRegistration(dataType **, dataType **, dataType **, const size_t imageHeight, const size_t imageLength, const size_t imageWidth, registrationParams params, optimizationMethod optimization)
 ```
 
 
