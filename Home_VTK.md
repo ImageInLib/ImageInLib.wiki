@@ -21,3 +21,5 @@ You can read more about the library from the following documentations:
 * [VTK File Info Struct](https://bitbucket.org/deaspo/vtkproject/wiki/VTK%20File%20Info%20Struct)
 
 Have fun!
+
+![](https://vtk.org/wp-content/uploads/2018/09/VTK_Logo.svg)
