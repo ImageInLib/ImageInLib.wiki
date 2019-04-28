@@ -7,7 +7,7 @@ typedef struct
 	Point3D rotation;
 	dataType centroid[3];
 	dataType imageBackground;
-} affineTransformParameters;
+} Affine_Transform_Parameters;
 ```
 
 * translation – a struct that stores the translation for x, y, z directions
