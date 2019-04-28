@@ -14,13 +14,13 @@ The aforementioned filter have been implemented in the library.
 ## How to apply these filters ##
 
 ```c
-void filterImage(ImageData inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,
-dataType  coef, dataType  eps2, size_t numberOfTimeStep, const filterMethod method)
+void filterImage(Image_Data inputImageData, Filter_Parameters filterParameters, const size_t maxNumberOfSolverIteration,
+dataType  coef, dataType  eps2, size_t numberOfTimeStep, const FilterMethod method)
 ```
 
-* inputImageData – the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure) that contains the input image to be filtered
-* filterMethod - the structure that contains the various types of filters implemented in the library
-* FilterParameters – a struct that stores parameters needed for filteration:
+* inputImageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
+* FilterMethod - the structure that contains the various types of filters implemented in the library
+* Filter_Parameters – a struct that stores parameters needed for filteration:
 
 ```c
 typedef enum
@@ -31,10 +31,10 @@ typedef enum
         	NONLINEAR_HEATEQUATION_IMPLICIT,
         	MEAN_CURVATURE_FILTER,
         	GEODESIC_MEAN_CURVATURE_FILTER
-} filterMethod;
+} FilterMethod;
 ```
 
-The filterParameters is defined as:
+The Filter_Parameters is defined as:
 
 ```c
 typedef struct
@@ -50,7 +50,7 @@ typedef struct
    	size_t timeStepsNum; //number of time step
    	size_t maxNumberOfSolverIteration;
    	size_t maxNumberOftimeSteps;
-} filterParameters;
+} Filter_Parameters;
 ```
 
 
@@ -68,7 +68,7 @@ int main()
    	// Preparation of input
    	// ...
    	// Apply filter to image …
- 	filterImage(inputImageData,filterParameters, maxNumberOfSolverIteration,    edge_detector_coefficient, eps2, numberOfTimeStep, NONLINEAR_HEATEQUATION_IMPLICIT);
+ 	filterImage(inputImageData,filterParameters, maxNumberOfSolverIteration, edge_detector_coefficient, eps2, numberOfTimeStep, NONLINEAR_HEATEQUATION_IMPLICIT);
  
    	// Store or use the results elsewhere
    	// ...
