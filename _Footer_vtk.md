@@ -1,1 +1,0 @@
-![](https://vtk.org/wp-content/uploads/2018/09/VTK_Logo.svg)
