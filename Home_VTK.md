@@ -9,14 +9,6 @@ A library for reading and storing vtk files. Developed using the tool from [VTK]
 * Read common image formats i.e. jpeg, png
 * store use defined data as vtk
 
-The repo itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us.
-
-Go ahead and try:
-
-```
-$ git clone https://deaspo@bitbucket.org/deaspo/vtkproject.git/
-```
-
 The language used is C++/C.
 
 You can read more about the library from the following documentations:
