@@ -6,7 +6,7 @@ typedef struct
 	dataType objectPixel;
 	dataType initValue;
 	dataType tolerance;
-}distanceMapParams;
+} Distance_Map_Params;
 ```
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
