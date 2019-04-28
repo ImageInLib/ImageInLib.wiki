@@ -8,18 +8,18 @@ However, only SUBSURF segmentation model has been implemented in the library.
 ## How to apply the SUBSURF segmentation model ##
 
 ```c
-void segmentImage(ImageData inputImageData, SegParameters segParameters, FilterParameters explicit_lhe_Parameters, Point3D * centers, size_t no_of_centers, unsigned char * outputPathPtr, const segmentationMethod model)
+void segmentImage(Image_Data inputImageData, Segmentation_Parameters segParameters, Filter_Parameters explicit_lhe_Parameters, Point3D * centers, size_t no_of_centers, unsigned char * outputPathPtr, const SegmentationMethod model)
 ```
 
-* inputImageData – input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure) that contains the input image to be segmented
-* SegParameters - the structure that contains the parameters used for segmentation
+* inputImageData – input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be segmented
+* Segmentation_Parameters - the structure that contains the parameters used for segmentation
 * centers - a [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure) pointer contains 3D centers
 * size_t no_of_centers - number of centers for objects to be segmented. If only one object is needed to be segmented, then no_of_centers is just one.
 * outputPathPtr - pointer path to location where the segmentation result (s) will be saved
-* segmentationMethod - the segmentation model to apply
-* filterParameters - a struct that stores parameters needed presmoothing
+* SegmentationMethod - the segmentation model to apply
+* Filter_Parameters - a struct that stores parameters needed for pre-smoothing
 
-The SegParameters is defined as:
+The Segmentation_Parameters is defined as:
 
 ```c
 typedef struct
@@ -35,10 +35,10 @@ typedef struct
 	dataType h; // Grid size
 	dataType omega_c; // relaxation parameter in SOR implementation using Gauss-Seidel
 	dataType gauss_seidelTolerance; // acceptable tolerance for Gauss-Seidel iterations
-} SegParameters;
+} Segmentation_Parameters;
 ```
  
-The filterParameters is defined as:
+The Filter_Parameters is defined as:
 
 ```c
 typedef struct
@@ -54,10 +54,10 @@ typedef struct
    	size_t timeStepsNum; // number of time step
    	size_t maxNumberOfSolverIteration;
    	size_t maxNumberOftimeSteps;
-} filterParameters;
+} Filter_Parameters;
 ```
  
-The segmentationMethod is defined as:
+The SegmentationMethod is defined as:
 typedef enum
 
 ```c
@@ -65,7 +65,7 @@ typedef struct
 {
     GSUBSURF_MODEL = 1,
     GSUBSURF_ATLAS_MODEL
-} segmentationMethod;
+} SegmentationMethod;
 ```
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
