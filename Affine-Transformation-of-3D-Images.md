@@ -13,16 +13,16 @@ In addition, the transformation is calculated from the [centroid or geometric ce
 ## How to Affine transform an image ##
 
 ```c
-void transformImage(ImageData image, void ** outputTransformedImage, affineTransformParameters affineTransformParam, transformationMethod transform)
+void transformImage(Image_Data image, dataType **outputTransformedImage, Affine_Transform_Parameters affineTransformParam, TransformationMethod transform)
 ```
 
 
-* image - the input [ImageData](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
+* image - the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
 * outputTransformedImage – the resultant transformed image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
-* affineTransformParameters – [affineTransformParameters](https://github.com/ImageInLib/ImageInLib/wiki/affineTransformParameters%20structure) containing the parameters needed for transformation:
-* transformationMethod – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
+* affineTransformParam – [Affine_Transform_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/affineTransformParameters%20structure) containing the parameters needed for transformation:
+* transform – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
 
-The affineTransformParameters  struct is defined as:
+The Affine_Transform_Parameters struct is defined as:
 
 ```c
 typedef struct
@@ -32,19 +32,19 @@ typedef struct
 	Point3D rotation;
 	dataType centroid[3];
 	dataType imageBackground;
-} affineTransformParameters;
+} Affine_Transform_Parameters;
 ```
 
 * translation, scaling and rotation are of structure [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure).
 
-The transformation method transformationMethod struct is defined as:
+The transformation method TransformationMethod struct is defined as:
 
 ```c
 typedef enum
 {
 	FORWARD_TRANSFORM = 1,
 	INVERSE_TRANSFORM
-} transformationMethod;
+} TransformationMethod;
 ```
 
 To perform transformation, the set inputs are passed to the function `transformImage`
