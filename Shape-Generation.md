@@ -9,7 +9,7 @@ These 3D shapes have been implemented in the library.
 ## How to generate any of these shapes ##
 
 ```c
-void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3D center, Point3D blockCorner, dataType *fillBlockDimension, size_t length, size_t width, size_t height, dataType sphereRadius, dataType smallRadius, dataType fillValue, shapeType method)
+void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3D center, Point3D blockCorner, dataType *fillBlockDimension, size_t length, size_t width, size_t height, dataType sphereRadius, dataType smallRadius, dataType fillValue, ShapeType method)
 ```
 
 * inputDataPtr– pointer to 3D array that will contain the 3D shape to be generated
@@ -23,7 +23,7 @@ void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3
 * sphereRadius - radius of sphere and solid sphere
 * smallRadius - radius of hole to be introduced in sphere
 * fillValue - shape intensity value
-* method - type shape to be generated
+* ShapeType - type shape to be generated
 
 ```c
 typedef enum
@@ -32,7 +32,7 @@ typedef enum
 	SOLID_SPHERE = 2,
 	SPHERE_WITH_HOLES = 3,
 	CUBOID = 4
-} shapeType;
+} ShapeType;
 
 ```
 
