@@ -4,7 +4,7 @@ Registration is the determination of the geometrical transformation that aligns 
 
 
 ```c
-void imageRegistration(dataType **, dataType **, dataType **, const size_t imageHeight, const size_t imageLength, const size_t imageWidth, registrationParams params, optimizationMethod optimization)
+void imageRegistration(dataType **, dataType **, dataType **, const size_t imageHeight, const size_t imageLength, const size_t imageWidth, Registration_Params params, Optimization_Method optimization)
 ```
 
 
@@ -12,10 +12,10 @@ void imageRegistration(dataType **, dataType **, dataType **, const size_t image
 * movingImage – the image that is to be registered to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * registeredImage – the resultant image after registering the movingImage to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * Image data dimension (3D) which comprises the following: height, length and width
-* registrationParams – registration parameters
-* optimizationMethod - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
+* Registration_Params – registration parameters
+* Optimization_Method - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
 
-The registrationParams is defined as :
+The Registration_Params is defined as :
 
 ```c
 typedef struct
@@ -27,20 +27,20 @@ typedef struct
 	dataType translation_weight; // Rate of change of translation
 	dataType h; // Voxel lenght
 	size_t max_iterations; // Number of registration iterations
-	AffineParameter affineResults; // Affine transformation struct holder calculated after results
+	Affine_Parameter affineResults; // Affine transformation struct holder calculated after results
 	dataType imageBackground; // Background of image
 	bool displayRegistrationStepOutputs; // Toggles display registration progress at each iteration or final results
-} registrationParams;
+} Registration_Params;
 ```
 
-And the optimizationMethod is defined as:
+And the Optimization_Method is defined as:
 
 ```c
 typedef enum
 {
 	GRADIENT_DESCENT = 1,
 	STOCHASTIC_DESCENT
-} optimizationMethod;
+} Optimization_Method;
 ```
 
 And the call to the registration function is made in the following way:
