@@ -21,18 +21,18 @@ An overview of the distance function methods according to their classification
 
 
 ```c
-void computeDistanceMap(void **outputDistanceData, void **inputImageData, const size_t imageLength, const size_t imageWidth, const size_t imageHeight, distanceMapParams distParams, distanceMapMethod method)
+void computeDistanceMap(void **outputDistanceData, void **inputImageData, const size_t imageLength, const size_t imageWidth, const size_t imageHeight, Distance_Map_Params distParams, DistanceMapMethod method)
 ```
 
 
 * outputDistanceData – an initially empty 3D container that will contain the calculated distance function output (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * inputImageData – an 3D input which we calculate the distance function for. Must be a valid image data (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
-* distParams - [distanceMapParams](https://github.com/ImageInLib/ImageInLib/wiki/distanceMapParams%20structure) containing the parameters needed for distance map calculation
-* distanceMapMethod – the distance function method to use to compute the distance functions
+* distParams - [Distance_Map_Params](https://github.com/ImageInLib/ImageInLib/wiki/Distance_Map_Params-structure) containing the parameters needed for distance map calculation
+* DistanceMapMethod– the distance function method to use to compute the distance functions
 
 
-And the distanceMapMethod is a enum defined as:
+And the DistanceMapMethod is a enum defined as:
 
 
 ```c
@@ -42,7 +42,7 @@ typedef enum
    	FAST_MARCH,
    	ROUY_TOURIN,
    	BRUTE_FORCE
-} distanceMapMethod;
+} DistanceMapMethod;
 ```
 
 To use any of the defined distance function method, pass the selected names as an input to compute distance function as shown below.
