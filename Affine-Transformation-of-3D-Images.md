@@ -19,7 +19,7 @@ void transformImage(Image_Data image, dataType **outputTransformedImage, Affine_
 
 * image - the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/ImageData%20structure)  that contains the input image to be transformed and its dimension
 * outputTransformedImage – the resultant transformed image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
-* affineTransformParam – [Affine_Transform_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/affineTransformParameters%20structure) containing the parameters needed for transformation:
+* affineTransformParam – [Affine_Transform_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Affine_Transform_Parameters-structure) containing the parameters needed for transformation:
 * transform – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
 
 The Affine_Transform_Parameters struct is defined as:
