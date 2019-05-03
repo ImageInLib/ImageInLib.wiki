@@ -23,7 +23,7 @@ void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3
 * sphereRadius - radius of sphere and solid sphere
 * smallRadius - radius of hole to be introduced in sphere
 * fillValue - shape intensity value
-* ShapeType - type shape to be generated
+* method - type shape to be generated
 
 ```c
 typedef enum
