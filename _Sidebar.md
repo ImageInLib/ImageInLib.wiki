@@ -1,0 +1,1 @@
+We follow this [Coding Standards](https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html) in our codes
