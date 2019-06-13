@@ -20,6 +20,17 @@ We also have a [VTK](https://vtk.org) imaging library which offers support for r
 
 All the implementations are for **3D data** and uses the **C** language. To use various functionalities please visit their respective pages.
 
+### How To Use
+
+To use this library, you must have an **existing C/C++ solution!**
+
+1. Download the repository as a zip
+2. Extract the zip to a folder
+3. Open the ImageInLib solution file in the extracted folder and build it. To find it see [solution file location](https://github.com/ImageInLib/ImageInLib/tree/master/ImageInLib)
+3. From your already existing solution, right click on the solution > Add > Existing Project ...
+4. Navigate to the extracted zip folder ImageInLib > ImageInLib and select the ImageInLib.vcxproj file, found at [ImageInLib.vcxproj file location](https://github.com/ImageInLib/ImageInLib/tree/master/ImageInLib/ImageInLib). Read more about this process at [Add an Existing Project to a Solution](https://docs.microsoft.com/en-us/sql/ssms/solution/add-an-existing-project-to-a-solution?view=sql-server-2017)
+5. To continue, the next steps can be found here --> [How To Use Library in an Existing Solution](https://github.com/ImageInLib/ImageInLib/wiki/how_to_use)
+
 Have fun!
 
 **This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No. 721537**
