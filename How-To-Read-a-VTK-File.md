@@ -20,4 +20,4 @@ int main()
 }
 ```
 
-The read file and it properties are are stored in the **vtkDataContainer**, which can be used further by the user.
+The read file and it properties are are stored in the **[vtkDataContainer](https://github.com/ImageInLib/ImageInLib/wiki/VTK-File-Info-Struct)**, which can be used further by the user.
