@@ -19,6 +19,4 @@ You can read more about the library from the following documentations:
 * [Store VTK FIle function](https://github.com/ImageInLib/ImageInLib/wiki/Store-VTK-FIle-Function)
 * [VTK File Info Struct](https://github.com/ImageInLib/ImageInLib/wiki/Store-VTK-FIle-Function)
 
-Have Coding!
-
 ![](https://vtk.org/wp-content/uploads/2018/09/VTK_Logo.svg)
