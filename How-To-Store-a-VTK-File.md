@@ -1,8 +1,7 @@
 To store a vtk file, use the funtion [storeVtkFile](https://bitbucket.org/deaspo/vtkproject/wiki/Read%20VTK%20File%20Function) as follows:
 
 
-```
-#!c++
+```c
 
 #include "common_vtk.h" // Required !
 
