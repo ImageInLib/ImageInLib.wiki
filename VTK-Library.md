@@ -7,7 +7,7 @@ A library for reading and storing vtk files. Developed using the tool from [VTK]
 * Release/Debug 64 bit support
 * Read, store vtk files
 
-The language used is C++/C.
+The language used is C/C++.
 
 You can read more about the library from the following documentations:
 
