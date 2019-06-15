@@ -2,7 +2,7 @@ Function stores user data as vtk file. This user data is passed as [vtkImageData
 
 ```c
 
-int storeVtkFile(const char * outputFilePath, vtkFileInfo * vtkMetaInfo)
+int storeVtkFile(const char * outputFilePath, Vtk_File_Info * vtkMetaInfo)
 {
 	// Creates A new imageData Pointer
 	vtkSmartPointer<vtkImageData> imageData = vtkSmartPointer<vtkImageData>::New();
