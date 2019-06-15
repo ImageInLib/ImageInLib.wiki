@@ -13,7 +13,7 @@ The language used is C++/C.
 You can read more about the library from the following documentations:
 
 * **[How To Read a VTK File](https://github.com/ImageInLib/ImageInLib/wiki/How-To-Read-a-VTK-File)**
-* **[How To Store a VTK File](https://bitbucket.org/deaspo/vtkproject/wiki/How%20To%20Store%20a%20VTK%20File)**
+* **[How To Store a VTK File](https://github.com/ImageInLib/ImageInLib/wiki/How-To-Read-a-VTK-File)**
 * [Create VTK Image Data](https://bitbucket.org/deaspo/vtkproject/wiki/Create%20VTK%20Image%20Data)
 * [Read VTK File function](https://bitbucket.org/deaspo/vtkproject/wiki/Read%20VTK%20File%20Function)
 * [Store VTK FIle function](https://bitbucket.org/deaspo/vtkproject/wiki/Store%20VTK%20FIle%20Function)
