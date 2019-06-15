@@ -1,6 +1,6 @@
 # VTK Library
 
-A library for reading and storing vtk files. Developed using the tool from [VTK](https://vtk.org). Read more about the open source toolkit from [VTK](https://vtk.org).
+A library for reading and storing vtk files. Developed using the tool from [VTK](https://vtk.org). 
 
 ## Library Features
 
