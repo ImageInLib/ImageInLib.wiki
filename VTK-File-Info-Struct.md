@@ -18,7 +18,7 @@ typedef struct {
 	vtkDataType vDataType; // datatype
 	dataType ** dataPointer; // Pointer with data values
 	vtkOperation operation;
-} vtkFileInfo;
+} Vtk_File_Info;
 ```
 
 It is **important (required) this be define** before use of any vtk read or store functions. It is enough to be initialized when [readVtkFile](https://github.com/ImageInLib/ImageInLib/wiki/Read-VTK-File-Function) is used, it will be populated with correct info when read is successful. When storing a vtk file make sure this struct has been defined and has all the needed parameters defined before passing it to the [storeVtkFile](https://github.com/ImageInLib/ImageInLib/wiki/Store-VTK-FIle-Function) function.
