@@ -20,4 +20,4 @@ int main()
 }
 ```
 
-The user passes [vtkDataContainer](https://bitbucket.org/deaspo/vtkproject/wiki/VTK%20File%20Info%20Struct) with already filled data and its desired properties to the function. Read more about [Store VTK FIle Function](https://bitbucket.org/deaspo/vtkproject/wiki/Store%20VTK%20FIle%20Function)
+The user passes [vtkDataContainer](https://bitbucket.org/deaspo/vtkproject/wiki/VTK%20File%20Info%20Struct) with already filled data and its desired properties to the function. Read more about [Store VTK FIle Function](https://github.com/ImageInLib/ImageInLib/wiki/Store-VTK-FIle-Function)
