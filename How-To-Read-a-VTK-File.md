@@ -8,7 +8,7 @@ To read a vtk file, use the funtion [readVtkFile](https://github.com/ImageInLib/
 int main()
 {
 	// Set up core struct - Important and managed by the user for custom data created by the user
-	vtkFileInfo * vtkDataContainer = (vtkFileInfo *)malloc(sizeof(vtkFileInfo));
+	Vtk_File_Info * vtkDataContainer = (Vtk_File_Info *)malloc(sizeof(Vtk_File_Info));
 	// Path to input file
 	const char inputFilePath[] = "..//pathToFile.vtk";
 	// Function Read
