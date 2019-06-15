@@ -20,4 +20,4 @@ int main()
 }
 ```
 
-The read file and it properties are are stored in the ** vtkDataContainer **, which can be used further by the user. Read more about [Read VTK File Function](https://bitbucket.org/deaspo/vtkproject/wiki/Read%20VTK%20File%20Function)
+The read file and it properties are are stored in the **vtkDataContainer**, which can be used further by the user.
