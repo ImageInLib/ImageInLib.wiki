@@ -1,8 +1,7 @@
 Functions reads a vtk file using the input path set and given by the user. Defined as:
 
 
-```
-#!c++
+```c
 
 int readVtkFile(const char * inputFilePath, vtkFileInfo * vtkMetaInfo)
 {
