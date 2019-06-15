@@ -1,4 +1,4 @@
-To read a vtk file, use the funtion [readVtkFile](https://bitbucket.org/deaspo/vtkproject/wiki/Read%20VTK%20File%20Function) as follows:
+To read a vtk file, use the funtion [readVtkFile](https://github.com/ImageInLib/ImageInLib/wiki/Read-VTK-File-Function) as follows:
 
 
 ```c
