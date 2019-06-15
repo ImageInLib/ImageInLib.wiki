@@ -2,8 +2,7 @@ These defined when reading (copyTo) or when storing (copyFrom) vtk. When reading
 
 It is defined as:
 
-```
-#!c++
+```c
 
 typedef enum {
 	copyTo,
