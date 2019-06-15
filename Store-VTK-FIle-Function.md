@@ -1,7 +1,6 @@
 Function stores user data as vtk file. This user data is passed as []() together with the path to store the file. Defined as:
 
-```
-#!c++
+```c
 
 int storeVtkFile(const char * outputFilePath, vtkFileInfo * vtkMetaInfo)
 {
