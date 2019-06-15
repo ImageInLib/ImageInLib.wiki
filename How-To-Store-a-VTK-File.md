@@ -1,4 +1,4 @@
-To store a vtk file, use the funtion [storeVtkFile](https://bitbucket.org/deaspo/vtkproject/wiki/Read%20VTK%20File%20Function) as follows:
+To store a vtk file, use the funtion [storeVtkFile](https://github.com/ImageInLib/ImageInLib/wiki/Store-VTK-FIle-Function) as follows:
 
 
 ```c
