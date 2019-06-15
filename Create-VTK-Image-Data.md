@@ -3,7 +3,7 @@ This function creates a [vtkImageData ](https://vtk.org/doc/nightly/html/classvt
 
 ```c
 
-int createVtkImageData(vtkImageData * imageData, vtkFileInfo * vtkInfo)
+int createVtkImageData(vtkImageData * imageData, Vtk_File_Info * vtkInfo)
 {
 	imageData->SetDimensions(vtkInfo->dimensions);
 	imageData->SetSpacing(vtkInfo->spacing);
