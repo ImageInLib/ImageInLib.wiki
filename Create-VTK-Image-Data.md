@@ -1,8 +1,7 @@
 This function creates a [vtkImageData ](https://vtk.org/doc/nightly/html/classvtkImageData.html). Defined as follows:
 
 
-```
-#!c++
+```c
 
 int createVtkImageData(vtkImageData * imageData, vtkFileInfo * vtkInfo)
 {
