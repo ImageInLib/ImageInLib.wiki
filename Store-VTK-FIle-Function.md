@@ -1,4 +1,4 @@
-Function stores user data as vtk file. This user data is passed as []() together with the path to store the file. Defined as:
+Function stores user data as vtk file. This user data is passed as [vtkImageData ](https://vtk.org/doc/nightly/html/classvtkImageData.html) together with the path to store the file.
 
 ```c
 
@@ -28,4 +28,4 @@ int storeVtkFile(const char * outputFilePath, vtkFileInfo * vtkMetaInfo)
 }
 ```
 
-Uses the function [createVtkImageData](https://bitbucket.org/deaspo/vtkproject/wiki/Create%20VTK%20Image%20Data) to manually create a [vtkDataObject](https://vtk.org/doc/nightly/html/classvtkDataObject.html)
+Uses the function [createVtkImageData](https://github.com/ImageInLib/ImageInLib/wiki/Create-VTK-Image-Data) to manually create a [vtkDataObject](https://vtk.org/doc/nightly/html/classvtkDataObject.html)
