@@ -1,4 +1,4 @@
-Functions reads a vtk file using the input path set and given by the user. Defined as:
+Functions reads a vtk file using the input path set and given by the user.
 
 
 ```c
