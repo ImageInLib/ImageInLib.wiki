@@ -3,7 +3,7 @@ Functions reads a vtk file using the input path set and given by the user.
 
 ```c
 
-int readVtkFile(const char * inputFilePath, vtkFileInfo * vtkMetaInfo)
+int readVtkFile(const char * inputFilePath, Vtk_File_Info * vtkMetaInfo)
 {
 	// Set up the reader obj
 	vtkSmartPointer<vtkGenericDataObjectReader> readGenericVtk = vtkSmartPointer<vtkGenericDataObjectReader>::New();
