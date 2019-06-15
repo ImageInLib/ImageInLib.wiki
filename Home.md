@@ -1,6 +1,6 @@
 # ImageInLife Image Processing Library
 
-ImageInLib is a library created by the [ImageInLife](http://imageinlife.eu) teams from [Tatramed s.r.o](https://tatramed.sk) and [Slovak University of Technology](https://www.stuba.sk) for the **Training European Experts in Multilevel Bioimaging, Analysis and Modelling of Vertebrate Development and Disease**
+ImageInLib is an image processing library created by the [ImageInLife](http://imageinlife.eu) teams from [Tatramed s.r.o](https://tatramed.sk) and [Slovak University of Technology](https://www.stuba.sk) for the **Training European Experts in Multilevel Bioimaging, Analysis and Modelling of Vertebrate Development and Disease**
 
 ## Features of the **ImageInLib**
 
@@ -16,9 +16,9 @@ The following image processing techniques have been implemented in the library:
 * [Shape generation](https://github.com/ImageInLib/ImageInLib/wiki/Shape-Generation)
 * [Statistical shape analysis](https://github.com/ImageInLib/ImageInLib/wiki/Statistical%20Shape%20Analysis)
 
-We also have a [VTK](https://vtk.org) imaging library which offers support for reading and storing vtk files. Our chosen data format is vtk. Read more about its usage in **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Library)**.
+We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Library)** imaging library which offers support for reading and storing vtk files. Our chosen data format is vtk.
 
-All the implementations are for **3D data** and uses the **C** language. To use various functionalities please visit their respective pages.
+All the implementations are for **3D data** and uses the **C/C++** language. To use various functionalities please visit their respective pages.
 
 ### How To Use
 
@@ -31,7 +31,7 @@ To use this library, you must have an **existing C/C++ solution!**
 
 ### Licensing
 
-ImageInLib/ImageInLib is licensed under the **BSD 3-Clause "New" or "Revised" License**
+ImageInLib is licensed under the **[BSD 3-Clause "New" or "Revised" License](https://github.com/ImageInLib/ImageInLib/blob/master/LICENSE)**
 
 **This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No. 721537**
 
