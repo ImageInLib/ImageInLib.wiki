@@ -3,7 +3,7 @@ This struct stores all the important meta information needed about a data read f
 * Spacing
 * Origin
 * Dimensions
-* vtk data type
+* [vtk data type](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Data-Type)
 * Pointer to the data itself
 * [vtk operation](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Operations)
 
