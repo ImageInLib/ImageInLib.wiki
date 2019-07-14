@@ -40,7 +40,37 @@ While using the above functionalities, we chose the optimization method as eithe
 
 ## Some results
 
+Here are some example results, case of the first human bladder
+
+We were interested in finding the following affine transformation
+
+![Known transfoormation](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_tofind.png)
+
+Our results, comparing standard vs stochastic (100 and 1000 points) gradient descent methods are given in the following table
+
+![Results comparing gradient decent methods](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_1.png)
+
+and accompanying Energy vs iteration figure
+
+![Energy vs Iteration](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_found_1.png)
+
+When we used brute force method to calculate the distance values instead of Fast Sweeping Method, we had the following results
+
+![Bruteforce vs Fast sweeping](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_bf_1.png)
+
+The effects of applying parallelization to the Stochastic gradient approach, is shown in the following table
+
+![Run times](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_times_1.png)
+
+where **test1** and **test2** are the parallelized implementation of the brute force method using [OpenMp](). The results are shown in the following figure
+
+![Times bar chart](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_times_1.png)
+
+In Sgd.Fsm we calculated distance maps using Fast sweeping method, in Sgd.Bf we calculated distance values using the brute force approach whereares in **test1** and **test2** we parallelized the brute foce approach and affine transformations plus brute force method respectively.
+
 ## Further Improvements
 
-### Access and citing this Paper
+In future release, we plan to parallelize the methods using [CUDA](). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes. Also we plan to consider using some of the interface points instead of all points in the interface. The selection of interface points will be random
 
+### Access and citing this Paper
+**The article is till under review.**
