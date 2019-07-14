@@ -15,7 +15,7 @@ While at it, we applied several computational optimisation to make the whole pro
 2. Bounding box around the region of interest
 3 Narrow band updated along with the transformation update
 4. Calculation of distance values to the interface only in points required by stochastic gradient descent method
-5. Identification and parallelization of resource intensive sections. We used the [OpenMp]() standard API
+5. Identification and parallelization of resource intensive sections. We used the [OpenMp](https://en.wikipedia.org/wiki/OpenMP) standard API
 
 ## Data
 
@@ -62,7 +62,7 @@ The effects of applying parallelization to the Stochastic gradient approach, is 
 
 ![Run times](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_times_1.png)
 
-where **test1** and **test2** are the parallelized implementation of the brute force method using [OpenMp](). The results are shown in the following figure
+where **test1** and **test2** are the parallelized implementation of the brute force method using [OpenMp](https://en.wikipedia.org/wiki/OpenMP). The results are shown in the following figure
 
 ![Times bar chart](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_times_1.png)
 
@@ -70,7 +70,7 @@ In Sgd.Fsm we calculated distance maps using Fast sweeping method, in Sgd.Bf we 
 
 ## Further Improvements
 
-In future release, we plan to parallelize the methods using [CUDA](). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes. Also we plan to consider using some of the interface points instead of all points in the interface. The selection of interface points will be random
+In future release, we plan to parallelize the methods using [CUDA](https://en.wikipedia.org/wiki/CUDA). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes. Also we plan to consider using some of the interface points instead of all points in the interface. The selection of interface points will be random
 
 ### Access and citing this Paper
 **The article is till under review.**
