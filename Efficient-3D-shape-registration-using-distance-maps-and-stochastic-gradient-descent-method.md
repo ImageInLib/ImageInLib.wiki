@@ -1,9 +1,13 @@
 # Article: Efficient 3D shape registration y using distance maps and stochastic gradient descent method
 
+***
+
 ## Overview
 
 This an implementation of an efficient 3D shape registration by using distance maps and [stochastic gradient descent method](https://en.wikipedia.org/wiki/Stochastic_gradient_descent). The proposed algorithm aims to find the optimal [affine transformation parameters](https://en.wikipedia.org/wiki/Affine_transformation) (translation, scaling and rotation) that maps two distance maps to each other **- we are maping two shapes represented as distance functions (resp. their zero isosurfaces. If you find optimal transformation between two shapes and apply it to distance function, you do not obtain same distance functions, but same isosurfaces)**. These distance maps represent the shapes as an interface and we apply [level sets]() methods to calculate the signed distance to these interfaces. To maximise the similarity between the two distance maps, we apply sum of squared difference (SSD) optimisation and gradient descent methods to minimise it. To address the shortcomings of the standard gradient descent method i.e. many iterations to compute the minimum, we implemented the stochastic gradient descent method. The outcome of these two methods are compared to show the advantages of using stochastic gradient
 descent method. In addition we implement computational optimisation's such as parallelization to speed up the registration process.
+
+***
 
 ## Introduction
 
@@ -17,6 +21,8 @@ While at it, we applied several computational optimisation to make the whole pro
 4. Calculation of distance values to the interface only in points required by stochastic gradient descent method
 5. Identification and parallelization of resource intensive sections. We used the [OpenMp](https://en.wikipedia.org/wiki/OpenMP) standard API
 
+***
+
 ## Data
 
 For our experiments, we used anonymized image data of human bladders, supplied to us by [TatraMed Software s.r.o](https://tatramed.sk). The data was saved in the [vtk]() file format. We used the [vtk functionality](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management) in the library to read and store this files. Sample dataset is shown below
@@ -29,6 +35,8 @@ For our experiments, we used anonymized image data of human bladders, supplied t
 
 The resolution for the data was 100x100x40 voxels each
 
+***
+
 ## Dependencies applied from the Library
 
 The following are the major functionalities used from the library and useful to doing the same procedure as ours
@@ -39,6 +47,8 @@ The following are the major functionalities used from the library and useful to 
 * [Image Distance registration](https://github.com/ImageInLib/ImageInLib/wiki/Image%20(Distance%20Map)%20Registration) - registration of two distance maps
 
 While using the above functionalities, we chose the optimization method as either standard or stochastic and other registration parameters as discussed in the article. See [Image Distance registration](https://github.com/ImageInLib/ImageInLib/wiki/Image%20(Distance%20Map)%20Registration)
+
+***
 
 ## Some results
 
@@ -72,9 +82,16 @@ In Sgd. + FSM we calculated distance maps using Fast sweeping method, in Sgd. + 
 
 We used a workstation with 6 cores/12 threads [**Intel® Core™ i7-5820K Processor**](https://ark.intel.com/content/www/us/en/ark/products/82932/intel-core-i7-5820k-processor-15m-cache-up-to-3-60-ghz.html) for these experiments
 
+***
+
 ## Further Improvements
 
 In future release, we plan to parallelize the methods using [CUDA](https://en.wikipedia.org/wiki/CUDA). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes.
 
+***
+
+## How To Run 
+
+***
 ### Access and citing this Paper
 **The article is till under review.**
