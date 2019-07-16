@@ -2,7 +2,7 @@
 
 ## Overview
 
-This an implementation of an efficient 3D shape registration by using distance maps and [stochastic gradient descent method](https://en.wikipedia.org/wiki/Stochastic_gradient_descent). The proposed algorithm aims to find the optimal [affine transformation parameters](https://en.wikipedia.org/wiki/Affine_transformation) (translation, scaling and rotation) that maps two distance maps to each other** - we are maping two shapes represented as distance functions (resp. their zero isosurfaces. If you find optimal transformation between two shapes and apply it to distance function, you do not obtain same distance functions, but same isosurfaces)**. These distance maps represent the shapes as an interface and we apply [level sets]() methods to calculate the signed distance to these interfaces. To maximise the similarity between the two distance maps, we apply sum of squared difference (SSD) optimisation and gradient descent methods to minimise it. To address the shortcomings of the standard gradient descent method i.e. many iterations to compute the minimum, we implemented the stochastic gradient descent method. The outcome of these two methods are compared to show the advantages of using stochastic gradient
+This an implementation of an efficient 3D shape registration by using distance maps and [stochastic gradient descent method](https://en.wikipedia.org/wiki/Stochastic_gradient_descent). The proposed algorithm aims to find the optimal [affine transformation parameters](https://en.wikipedia.org/wiki/Affine_transformation) (translation, scaling and rotation) that maps two distance maps to each other **- we are maping two shapes represented as distance functions (resp. their zero isosurfaces. If you find optimal transformation between two shapes and apply it to distance function, you do not obtain same distance functions, but same isosurfaces)**. These distance maps represent the shapes as an interface and we apply [level sets]() methods to calculate the signed distance to these interfaces. To maximise the similarity between the two distance maps, we apply sum of squared difference (SSD) optimisation and gradient descent methods to minimise it. To address the shortcomings of the standard gradient descent method i.e. many iterations to compute the minimum, we implemented the stochastic gradient descent method. The outcome of these two methods are compared to show the advantages of using stochastic gradient
 descent method. In addition we implement computational optimisation's such as parallelization to speed up the registration process.
 
 ## Introduction
@@ -29,7 +29,7 @@ For our experiments, we used anonymized image data of human bladders, supplied t
 
 ## Dependencies applied from the Library
 
-The following are the majpr functionalities used from the library and useful to doing the same procedure as ours
+The following are the major functionalities used from the library and useful to doing the same procedure as ours
 
 * [File management](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management) - reading and storing the vtk files
 * [Distance maps](https://github.com/ImageInLib/ImageInLib/wiki/Computing%20distance%20function%20on%20a%20pixel-based%20grid) - for representation of the shapes as distance maps
