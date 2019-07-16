@@ -67,7 +67,7 @@ where **test1** and **test2** are the parallelized implementation of the brute f
 
 ![Times bar chart](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_times_1.png)
 
-In Sgd. + Fsm we calculated distance maps using Fast sweeping method, in Sgd. + Bf we calculated distance values using the brute force approach whereares in **test1** and **test2** we parallelized the brute foce approach and affine transformations plus brute force method respectively.
+In Sgd. + FSM we calculated distance maps using Fast sweeping method, in Sgd. + BF we calculated distance values using the brute force approach whereares in **test1** and **test2** we parallelized the brute force approach and affine transformations plus brute force method respectively. **+ parameters of test machine should be added**
 
 ## Further Improvements
 
