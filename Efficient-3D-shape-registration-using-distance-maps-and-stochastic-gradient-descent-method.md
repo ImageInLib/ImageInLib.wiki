@@ -40,7 +40,7 @@ While using the above functionalities, we chose the optimization method as eithe
 
 ## Some results
 
-Here are some example results, case of the first human bladder
+Here are some example results, case of the **first** human bladder **of resolution ...**
 
 We were interested in finding the following affine transformation
 
