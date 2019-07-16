@@ -27,6 +27,8 @@ For our experiments, we used anonymized image data of human bladders, supplied t
 
 ![Bladder 3D](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/bladder3D.png)
 
+The resolution for the data was 100x100x40 voxels each
+
 ## Dependencies applied from the Library
 
 The following are the major functionalities used from the library and useful to doing the same procedure as ours
@@ -40,38 +42,39 @@ While using the above functionalities, we chose the optimization method as eithe
 
 ## Some results
 
-Here are some example results, case of the **first** human bladder **of resolution ...**
-
+In our numerical experiments, we measured rotations in radians, translation was in pixels. Here are some results from the article.
 We were interested in finding the following affine transformation
 
 ![Known transfoormation](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_tofind.png)
 **Particular columns should be explained (units should be added)**
 
-Our results, comparing standard vs stochastic (100 and 1000 points) gradient descent methods are given in the following table
+Our results, comparing standard vs stochastic (100 and 1000 random points) gradient descent methods are given in the following table. **Sgd. stands for Stochastic gradient descent**
 
 ![Results comparing gradient decent methods](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_1.png)
 
-and accompanying Energy vs iteration figure
+and accompanying plot Energy vs iteration figure, showing convergence of the above gradient methods during the registration process.
 
 ![Energy vs Iteration](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_found_1.png)
 
-When we used brute force method to calculate the distance values instead of Fast Sweeping Method, we had the following results
+In our second experiment, we used **brute force method** to calculate the distance values for the selected random points (100 and 1000 random points) instead of Fast Sweeping Method (FSM), that calculates the distance map in the whole domain, we got the following results when using Stochastic gradient descent method (**Sgd.**)
 
 ![Bruteforce vs Fast sweeping](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_bf_1.png)
 
-The effects of applying parallelization to the Stochastic gradient approach, is shown in the following table
+We also applied parallelization using [OpenMp](https://en.wikipedia.org/wiki/OpenMP) to the new approach, use of Brute force method to calculate distance values for the points. The results after applying parallelization to the Stochastic gradient approach, is shown in the following table. **test0** represents the sequential implementation (no parallelization), **test1** we parallelized **each** brute force distance value calculation using **4** threads and in **test2** we parallelized the [Affine transformation](https://github.com/ImageInLib/ImageInLib/wiki/Affine%20Transformation%20of%203D%20Images) using **2** threads plus **4** threads for **all** distances calculation
 
 ![Run times](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_found_times_1.png)
 
-where **test1** and **test2** are the parallelized implementation of the brute force method using [OpenMp](https://en.wikipedia.org/wiki/OpenMP). The results are shown in the following figure
+Accompanying figures of the above table are shown below
 
 ![Times bar chart](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/figure_times_1.png)
 
-In Sgd. + FSM we calculated distance maps using Fast sweeping method, in Sgd. + BF we calculated distance values using the brute force approach whereares in **test1** and **test2** we parallelized the brute force approach and affine transformations plus brute force method respectively. **+ parameters of test machine should be added**
+In Sgd. + FSM we calculated distance maps using Fast sweeping method, in Sgd. + BF we calculated distance values using the brute force approach.
+
+We used a workstation with 6 cores/12 threads [**Intel® Core™ i7-5820K Processor**](https://ark.intel.com/content/www/us/en/ark/products/82932/intel-core-i7-5820k-processor-15m-cache-up-to-3-60-ghz.html) for these experiments
 
 ## Further Improvements
 
-In future release, we plan to parallelize the methods using [CUDA](https://en.wikipedia.org/wiki/CUDA). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes. Also we plan to consider using some of the interface points instead of all points in the interface. The selection of interface points will be random
+In future release, we plan to parallelize the methods using [CUDA](https://en.wikipedia.org/wiki/CUDA). In addition, other computational optimization techniques to be considered include downsampling of the shapes and performing registration to the downsampled shapes.
 
 ### Access and citing this Paper
 **The article is till under review.**
