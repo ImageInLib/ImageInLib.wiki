@@ -138,9 +138,8 @@ int main()
 	return EXIT_SUCCESS;
 	//==============================================================================
 }
-
-For usage of each function, see the dependencies section how to use each.
 ```
+For usage of each function, see the dependencies section how to use each.
 
 ***
 ### Access and citing this Paper
