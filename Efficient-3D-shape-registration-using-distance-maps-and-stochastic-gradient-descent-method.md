@@ -92,6 +92,56 @@ In future release, we plan to parallelize the methods using [CUDA](https://en.wi
 
 ## How To Run 
 
+When using the imageinlib library, your main.py file should be structured as follows
+
+```c
+/* Headers from ImageInLib*/
+//==============================================================================
+#include "common_vtk.h" // Required to read, store vtk files!
+//==============================================================================
+#include "transformation.h"
+#include "registration.h" // Required to for registration!
+//==============================================================================
+int main()
+{
+	//==============================================================================
+	// Set up core struct - Important and managed by the user for custom data created by the user
+	Vtk_File_Info * vtkFixedDataContainer = (Vtk_File_Info *)malloc(sizeof(Vtk_File_Info));
+	Vtk_File_Info * vtkMovingDataContainer = (Vtk_File_Info *)malloc(sizeof(Vtk_File_Info));
+	//==============================================================================
+	// Initialise Empty container to store Registration results
+	Vtk_File_Info * vtkRegisteredDataContainer = (Vtk_File_Info *)malloc(sizeof(Vtk_File_Info));
+	// .... Initialise other parameters in the vtkRegisteredDataContainer 
+	//==============================================================================
+	// Path to input files for registration - Fixed and Moving Images
+	const char inputFilePathFixed[] = "..//pathToFile.vtk";
+	const char inputFilePathMoving[] = "..//pathToFile.vtk";
+	// Read Files
+	readVtkFile(inputFilePathFixed, vtkFixedDataContainer);
+	readVtkFile(inputFilePathMoving, vtkMovingDataContainer);
+	//==============================================================================
+	// Set Up Registration Parameters
+	// Create Registration Params
+	Registration_Params * regParams = (Registration_Params*)malloc(sizeof(Registration_Params));
+	// Set Up Registrations parameters - optmization, tolerance, step_size etc.
+	// ............
+	//==============================================================================
+	// Apply registration
+	imageRegistration(vtkMovingDataContainer->dataPointer, vtkFixedDataContainer->dataPointer, vtkRegisteredDataContainer ->dataPointer, vtkFixedDataContainer->height, vtkFixedDataContainer->length, vtkFixedDataContainer->width, *regParams, optimization);
+	//==============================================================================
+	// Store registered results
+	// Path to output file
+	const char outputRegisteredFilePath[] = "..//pathToFile.vtk";
+	// Function Store
+	storeVtkFile(outputRegisteredFilePath, vtkRegisteredDataContainer);
+	//==============================================================================
+	return EXIT_SUCCESS;
+	//==============================================================================
+}
+
+For usage of each function, see the dependencies section how to use each.
+```
+
 ***
 ### Access and citing this Paper
 **The article is till under review.**
