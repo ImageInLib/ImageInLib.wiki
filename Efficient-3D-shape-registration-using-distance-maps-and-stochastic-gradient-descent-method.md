@@ -19,7 +19,7 @@ While at it, we applied several computational optimisation to make the whole pro
 
 ## Data
 
-For our experiments, we used human bladders, supplied to us by [TatraMed Software s.r.o](https://tatramed.sk). The data was saved in the [vtk]() file format. We used the [vtk functionality](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management) in the library to read and store this files. Sample dataset is shown below
+For our experiments, we used anonymized image data of human bladders, supplied to us by [TatraMed Software s.r.o](https://tatramed.sk). The data was saved in the [vtk]() file format. We used the [vtk functionality](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management) in the library to read and store this files. Sample dataset is shown below
 
 ![Bladder Anterior](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/pelvis_bladder.PNG)
 
