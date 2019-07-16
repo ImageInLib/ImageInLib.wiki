@@ -45,6 +45,7 @@ Here are some example results, case of the **first** human bladder **of resoluti
 We were interested in finding the following affine transformation
 
 ![Known transfoormation](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/table_tofind.png)
+**Particular columns should be explained (units should be added)**
 
 Our results, comparing standard vs stochastic (100 and 1000 points) gradient descent methods are given in the following table
 
