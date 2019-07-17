@@ -19,42 +19,8 @@ dataType  coef, dataType  eps2, size_t numberOfTimeStep, const FilterMethod meth
 ```
 
 * inputImageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
-* FilterMethod - the structure that contains the various types of filters implemented in the library
-* Filter_Parameters – a struct that stores parameters needed for filteration:
-
-```c
-typedef enum
-{
-        	LINEAR_HEATEQUATION_EXPLICIT = 1,
-        	LINEAR_HEATEQUATION_IMPLICIT,
-        	NONLINEAR_HEATEQUATION_EXPLICIT,
-        	NONLINEAR_HEATEQUATION_IMPLICIT,
-        	MEAN_CURVATURE_FILTER,
-        	GEODESIC_MEAN_CURVATURE_FILTER
-} FilterMethod;
-```
-
-The Filter_Parameters is defined as:
-
-```c
-typedef struct
-{
-   	dataType timeStepSize; //size of time step
-   	dataType h; //the voxel length
-   	dataType sigma; //size of time step used for presmoothing
-   	dataType edge_detector_coefficient; //contant in Perona-Malik function
-   	dataType omega_c; //relaxation parament in SOR method
-   	dataType tolerance; //acceptable tolerance for the Gauss-Sediel iterations
-   	dataType eps2; //regularization factor (Evans–Spruck)
-   	size_t p;
-   	size_t timeStepsNum; //number of time step
-   	size_t maxNumberOfSolverIteration;
-   	size_t maxNumberOftimeSteps;
-} Filter_Parameters;
-```
-
-
-
+* [FilterMethod](https://github.com/ImageInLib/ImageInLib/wiki/FilterMethod) - the structure that contains the various types of filters implemented in the library
+* [Filter_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Filter_Parameters) – a struct that stores parameters needed for filteration:
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
  
