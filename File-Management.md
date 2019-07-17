@@ -11,36 +11,10 @@ bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
 * ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
 * pathPtr - location where the file will be loaded from or saved to
-* OperationType - the operation types indicates whether the operation will be loading or storage
-* LoadDataType - option for writing or storing data as either binary or Ascii.
-* Storage_Flags - determines what file mode operation to use when writing the file and whether to revert bytes when writing the data
+* [OperationType](https://github.com/ImageInLib/ImageInLib/wiki/operationType) - the operation types indicates whether the operation will be loading or storage
+* [LoadDataType](https://github.com/ImageInLib/ImageInLib/wiki/LoadDataType) - option for writing or storing data as either binary or Ascii.
+* [Storage_Flags](https://github.com/ImageInLib/ImageInLib/wiki/Storage_Flags) - determines what file mode operation to use when writing the file and whether to revert bytes when writing the data
 
-The operationType is defined as:
-
-```c
-typedef enum
-{
-	LOAD_DATA_RAW = 1,
-	STORE_DATA_RAW
-} OperationType;
-
-```
-The Storage_Flags is defined as:
-
-```c
-typedef struct {
-	bool revertDataBytes;
-	bool appendToFile;
-} Storage_Flags;
-```
-And LoadDataType as:
-
-```c
-typedef enum {
-	BINARY_DATA = 1,
-	ASCII_DATA
-} LoadDataType;
-```
 To call the manageFile, pass the inputs to the function as shown below:
 
 ```c
