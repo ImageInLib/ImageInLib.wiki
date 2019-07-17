@@ -32,6 +32,8 @@ typedef struct
 	Point3D rotation;
 	dataType centroid[3];
 	dataType imageBackground;
+	dataType imageForeground;
+	bool parallelize; // Use Parallelized or Sequential code
 } Affine_Transform_Parameters;
 ```
 
