@@ -12,41 +12,8 @@ void imageRegistration(dataType **, dataType **, dataType **, const size_t image
 * movingImage – the image that is to be registered to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * registeredImage – the resultant image after registering the movingImage to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * Image data dimension (3D) which comprises the following: height, length and width
-* Registration_Params – registration parameters
-* Optimization_Method - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
-
-The Registration_Params is defined as :
-
-```c
-typedef struct
-{
-	dataType tolerance; // Acceptable tolerance for Energy function
-	dataType step_size; // rate of convergence of Gradient descent
-	dataType rotation_weight; // Rate of change of rotation
-	dataType scaling_weight; // Rate of change of scaling
-	dataType translation_weight; // Rate of change of translation
-	dataType h; // Voxel lenght
-	size_t max_iterations; // Number of registration iterations
-	Affine_Parameter affineResults; // Affine transformation struct holder calculated after results
-	dataType imageBackground; // Background of image
-	bool displayRegistrationStepOutputs; // Toggles display registration progress at each iteration or final results
-	bool parallelize; // Use sequential or parallized code
-	bool use_clipbox; // Use clipbox region or whole domain
-	bool binary_nband; // use narrowband defined as binary or by distance map
-	bool use_FSM; // use Fast Sweeping Method or Brute Force method
-	char fPathname[100]; //Path to file to store each registration iteration results
-} Registration_Params;
-```
-
-And the Optimization_Method is defined as:
-
-```c
-typedef enum
-{
-	GRADIENT_DESCENT = 1,
-	STOCHASTIC_DESCENT
-} Optimization_Method;
-```
+* [Registration_Params](https://github.com/ImageInLib/ImageInLib/wiki/Registration_Params) – registration parameters
+* [Optimization_Method](https://github.com/ImageInLib/ImageInLib/wiki/Optimization_Method) - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
 
 And the call to the registration function is made in the following way:
 
