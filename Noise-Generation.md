@@ -17,16 +17,8 @@ void addNoiseToImage(dataType ** array3DPtr, const size_t xDim, const size_t yDi
 * yDim - width  of the 3D array
 * zDim - height of the 3D array
 * density – constant which determines the intensity of the noise to be added
-* NoiseType - this specifies the type noise to be added
+* [NoiseType](https://github.com/ImageInLib/ImageInLib/wiki/NoiseType) - this specifies the type noise to be added
 
-```c
-typedef enum
-{
-	SALT_AND_PEPPER = 1,
-	ADDITIVE_NOISE = 2,
-	MULTIPLICATIVE_NOISE = 3
-} NoiseType;
-```
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
 To call the addNoiseToImage, pass the inputs to the function as shown below:
