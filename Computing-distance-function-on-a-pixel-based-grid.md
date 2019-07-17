@@ -29,21 +29,7 @@ void computeDistanceMap(void **outputDistanceData, void **inputImageData, const 
 * inputImageData – an 3D input which we calculate the distance function for. Must be a valid image data (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
 * distParams - [Distance_Map_Params](https://github.com/ImageInLib/ImageInLib/wiki/Distance_Map_Params-structure) containing the parameters needed for distance map calculation
-* DistanceMapMethod– the distance function method to use to compute the distance functions
-
-
-And the DistanceMapMethod is a enum defined as:
-
-
-```c
-typedef enum
-{
-   	FAST_SWEEP = 1,
-   	FAST_MARCH,
-   	ROUY_TOURIN,
-   	BRUTE_FORCE
-} DistanceMapMethod;
-```
+* [DistanceMapMethod](https://github.com/ImageInLib/ImageInLib/wiki/DistanceMapMethod) – the distance function method to use to compute the distance functions
 
 To use any of the defined distance function method, pass the selected names as an input to compute distance function as shown below.
 
