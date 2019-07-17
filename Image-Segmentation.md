@@ -12,61 +12,13 @@ void segmentImage(Image_Data inputImageData, Segmentation_Parameters segParamete
 ```
 
 * inputImageData – input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be segmented
-* Segmentation_Parameters - the structure that contains the parameters used for segmentation
+* [Segmentation_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Segmentation_Parameters) - the structure that contains the parameters used for segmentation
 * centers - a [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure) pointer contains 3D centers
 * size_t no_of_centers - number of centers for objects to be segmented. If only one object is needed to be segmented, then no_of_centers is just one.
 * outputPathPtr - pointer path to location where the segmentation result (s) will be saved
-* SegmentationMethod - the segmentation model to apply
-* Filter_Parameters - a struct that stores parameters needed for pre-smoothing
+* [SegmentationMethod](https://github.com/ImageInLib/ImageInLib/wiki/SegmentationMethod) - the segmentation model to apply
+* [Filter_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Filter_Parameters) - a struct that stores parameters needed for pre-smoothing
 
-The Segmentation_Parameters is defined as:
-
-```c
-typedef struct
-{
-   	size_t maxNoGSIteration; // Maximum number of Gauss-Seidel iterations
-	dataType coef; // constant K in the Perona-Malik function G for the image
-	dataType eps2; // epsilon is the regularization factor (Evans-Spruck)
-	size_t numberOfTimeStep; // Number of current time step
-	size_t maxNoOfTimeSteps; // Maximum number of time step
-	size_t mod; // Kind of writing density
-	dataType segTolerance; // Tolerance for stopping of the segmentation process
-	dataType tau; // time step for the segmentation process
-	dataType h; // Grid size
-	dataType omega_c; // relaxation parameter in SOR implementation using Gauss-Seidel
-	dataType gauss_seidelTolerance; // acceptable tolerance for Gauss-Seidel iterations
-} Segmentation_Parameters;
-```
- 
-The Filter_Parameters is defined as:
-
-```c
-typedef struct
-{
-   	dataType timeStepSize; // size of time step
-   	dataType h; // voxel length
-   	dataType sigma; // size of time step used for presmoothing
-   	dataType edge_detector_coefficient; // contant in Perona-Malik function
-   	dataType omega_c; // relaxation parament in SOR method
-   	dataType tolerance; // acceptable tolerance for the Gauss-Sediel iterations
-   	dataType eps2; // regularization factor (Evans–Spruck)
-   	size_t p;
-   	size_t timeStepsNum; // number of time step
-   	size_t maxNumberOfSolverIteration;
-   	size_t maxNumberOftimeSteps;
-} Filter_Parameters;
-```
- 
-The SegmentationMethod is defined as:
-typedef enum
-
-```c
-typedef struct
-{
-    GSUBSURF_MODEL = 1,
-    GSUBSURF_ATLAS_MODEL
-} SegmentationMethod;
-```
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
 
 To call the filterImage, pass the inputs to the function segmentImage
