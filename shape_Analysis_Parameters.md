@@ -9,3 +9,8 @@ typedef struct
 	size_t meanCalcSteps; // number of steps to use to calculate the mean shape
 } shape_Analysis_Parameters;
 ```
+
+Read more about the following
+
+* [Registration_Params](https://github.com/ImageInLib/ImageInLib/wiki/Registration_Params) – registration parameters
+* [Optimization_Method](https://github.com/ImageInLib/ImageInLib/wiki/Optimization_Method) - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
