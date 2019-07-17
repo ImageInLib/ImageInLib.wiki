@@ -39,7 +39,7 @@ The resolution for the data was 100x100x40 voxels each
 
 ## Dependencies applied from the Library
 
-The following are the major functionalities used from the library and useful to doing the same procedure as ours
+The following are the major functionalities used from the library and useful to achieving the same procedure as ours
 
 * [File management](https://github.com/ImageInLib/ImageInLib/wiki/File%20Management) - reading and storing the vtk files
 * [Distance maps](https://github.com/ImageInLib/ImageInLib/wiki/Computing%20distance%20function%20on%20a%20pixel-based%20grid) - for representation of the shapes as distance maps
@@ -143,4 +143,4 @@ For usage of each function, see the dependencies section how to use each.
 
 ***
 ### Access and citing this Paper
-**The article is till under review.**
+**The article is still under review.**
