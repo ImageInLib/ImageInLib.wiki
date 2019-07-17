@@ -1,0 +1,13 @@
+The FilterMethod is defined as
+
+```c
+typedef enum
+{
+        	LINEAR_HEATEQUATION_EXPLICIT = 1,
+        	LINEAR_HEATEQUATION_IMPLICIT,
+        	NONLINEAR_HEATEQUATION_EXPLICIT,
+        	NONLINEAR_HEATEQUATION_IMPLICIT,
+        	MEAN_CURVATURE_FILTER,
+        	GEODESIC_MEAN_CURVATURE_FILTER
+} FilterMethod;
+```
