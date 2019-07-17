@@ -23,18 +23,7 @@ void generateShape(dataType **inputDataPtr, unsigned char *outputDataPtr, Point3
 * sphereRadius - radius of sphere and solid sphere
 * smallRadius - radius of hole to be introduced in sphere
 * fillValue - shape intensity value
-* method - type shape to be generated
-
-```c
-typedef enum
-{
-	SPHERE = 1,
-	SOLID_SPHERE = 2,
-	SPHERE_WITH_HOLES = 3,
-	CUBOID = 4
-} ShapeType;
-
-```
+* [method](https://github.com/ImageInLib/ImageInLib/wiki/ShapeType) - type shape to be generated
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
  
