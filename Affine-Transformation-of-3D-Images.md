@@ -20,34 +20,7 @@ void transformImage(Image_Data image, dataType **outputTransformedImage, Affine_
 * image - the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure)  that contains the input image to be transformed and its dimension
 * outputTransformedImage – the resultant transformed image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * affineTransformParam – [Affine_Transform_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Affine_Transform_Parameters-structure) containing the parameters needed for transformation:
-* transform – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
-
-The Affine_Transform_Parameters struct is defined as:
-
-```c
-typedef struct
-{
-	Point3D translation;
-	Point3D scaling;
-	Point3D rotation;
-	dataType centroid[3];
-	dataType imageBackground;
-	dataType imageForeground;
-	bool parallelize; // Use Parallelized or Sequential code
-} Affine_Transform_Parameters;
-```
-
-* translation, scaling and rotation are of structure [Point3D](https://github.com/ImageInLib/ImageInLib/wiki/Point3D%20structure).
-
-The transformation method TransformationMethod struct is defined as:
-
-```c
-typedef enum
-{
-	FORWARD_TRANSFORM = 1,
-	INVERSE_TRANSFORM
-} TransformationMethod;
-```
+* [transform](https://github.com/ImageInLib/ImageInLib/wiki/TransformationMethod) – a user can choose to apply forward or inverse transformation to the data by selecting one of the methods
 
 To perform transformation, the set inputs are passed to the function `transformImage`
 
