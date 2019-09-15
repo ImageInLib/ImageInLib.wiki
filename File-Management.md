@@ -4,7 +4,7 @@ Two file operations has been implemented:
 * Loading and Storage of raw files
 
 ```c
-bool manageFile(void  ** imageDataPtr, const size_t length, const size_t width,
+bool manageFile(dataType  ** imageDataPtr, const size_t length, const size_t width,
 	const size_t height, unsigned char * pathPtr, operationType operation, loadDataType dType, storageFlags flags
 ```
 
