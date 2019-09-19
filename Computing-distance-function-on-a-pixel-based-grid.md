@@ -21,7 +21,7 @@ An overview of the distance function methods according to their classification
 
 
 ```c
-void computeDistanceMap(void **outputDistanceData, void **inputImageData, const size_t imageLength, const size_t imageWidth, const size_t imageHeight, Distance_Map_Params distParams, DistanceMapMethod method)
+void computeDistanceMap(dataType **outputDistanceData, dataType **inputImageData, const size_t imageLength, const size_t imageWidth, const size_t imageHeight, Distance_Map_Params distParams, DistanceMapMethod method)
 ```
 
 
