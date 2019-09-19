@@ -1,8 +1,8 @@
-Function stores user data as vtk file. This user data is passed as [vtkImageData ](https://vtk.org/doc/nightly/html/classvtkImageData.html) together with the path to store the file.
+Function stores user data as vtk file. This user data is passed as [vtkImageData ](https://vtk.org/doc/nightly/html/classvtkImageData.html) together with the path to store the file and data form **Type** to store the files i.e. binary or text. Data form type is defined by [vtkDataForm](https://github.com/ImageInLib/ImageInLib/wiki/Data-Form)
 
 ```c
 
-int storeVtkFile(const char * outputFilePath, Vtk_File_Info * vtkMetaInfo)
+int storeVtkFile(const char * outputFilePath, Vtk_File_Info * vtkMetaInfo, vtkDataForm dataForm)
 {
 	// Creates A new imageData Pointer
 	vtkSmartPointer<vtkImageData> imageData = vtkSmartPointer<vtkImageData>::New();
@@ -10,11 +10,18 @@ int storeVtkFile(const char * outputFilePath, Vtk_File_Info * vtkMetaInfo)
 	createVtkImageData(imageData, vtkMetaInfo);
 	// VTK Reader
 	// Create a Writer
-	vtkSmartPointer<vtkGenericDataObjectWriter> writeGenericVtk = vtkSmartPointer<vtkGenericDataObjectWriter>::New();
+	vtkSmartPointer<vtkDataWriter> writeGenericVtk = vtkSmartPointer<vtkDataWriter>::New();
 
 	writeGenericVtk->SetInputData(imageData);
 	writeGenericVtk->SetFileName(outputFilePath);
-	writeGenericVtk->SetFileTypeToASCII();
+	if (dataForm == dta_ascii)
+	{
+		writeGenericVtk->SetFileTypeToASCII();
+	}
+	else
+	{
+		writeGenericVtk->SetFileTypeToBinary();
+	}
 	try
 	{
 		writeGenericVtk->Update();
