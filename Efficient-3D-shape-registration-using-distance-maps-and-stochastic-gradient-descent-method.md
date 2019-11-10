@@ -1,4 +1,4 @@
-# Article: Efficient 3D shape registration y using distance maps and stochastic gradient descent method
+# Article: Efficient 3D shape registration using distance maps and stochastic gradient descent method
 
 ***
 
