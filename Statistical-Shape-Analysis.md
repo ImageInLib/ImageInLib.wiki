@@ -46,7 +46,7 @@ On the left is a set of shapes we want to find the mean and on the right is the 
 # How to estimate a shape from a set of shapes #
 
 ```c
-void estimateSimilarShape(Shapes * inputShapes, dataType **, shape_Analysis_Parameters shapeParam, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
+void estimateSimilarShape(Shapes * inputShapes, dataType **shapeToEstimate, dataType ** estimatedShape, shape_Analysis_Parameters shapeParam, estimate_Params * estimateParams, dataType pcaThreshold, size_t height, size_t length, size_t width, size_t numShapes)
 ```
 
 * inputShapes – input pointer to [Shape](https://github.com/ImageInLib/ImageInLib/wiki/shapeContainer) that stores the set of shapes we wish to estimate from.
@@ -54,6 +54,7 @@ void estimateSimilarShape(Shapes * inputShapes, dataType **, shape_Analysis_Para
 * pcaThreshold – threshold cumulative energy to select subset of the eigenvalues used to select the subset of the eigenvectors i.e. >= threshold
 * numShapes - the number of shapes in the set.
 * [shape_Analysis_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/shape_Analysis_Parameters) – a struct that stores parameters needed during calculation of mean shape
+* [estimateParams](https://github.com/ImageInLib/ImageInLib/wiki/Estimation-Parameters) - a struct that stores estimation passed parameters.
 * Image data dimension (3D) which comprises the following: height, length and width.
 
 The shapeToEstimate is  [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType). It also the output which has been estimated. 
