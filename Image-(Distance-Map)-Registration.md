@@ -13,7 +13,7 @@ void imageRegistration(dataType **, dataType **, dataType **, const size_t image
 * registeredImage – the resultant image after registering the movingImage to the fixedImage (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **).
 * Image data dimension (3D) which comprises the following: height, length and width
 * [Registration_Params](https://github.com/ImageInLib/ImageInLib/wiki/Registration_Params) – registration parameters
-* [Optimization_Method](https://github.com/ImageInLib/ImageInLib/wiki/Optimization_Method) - the user can choose whether to use Standard or Stochastic gradient descent method as the optimization.
+* [Optimization_Method](https://github.com/ImageInLib/ImageInLib/wiki/Optimization_Method) - the user can choose whether to use Standard or Stochastic gradient or Block coordinate descent method as the optimization.
 
 And the call to the registration function is made in the following way:
 
