@@ -4,6 +4,7 @@ Tthe Optimization_Method is defined as:
 typedef enum
 {
 	GRADIENT_DESCENT = 1,
-	STOCHASTIC_DESCENT
+	STOCHASTIC_DESCENT,
+	BLOCK_COORDINATE_DESCENT
 } Optimization_Method;
 ```
