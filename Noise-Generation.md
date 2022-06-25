@@ -3,20 +3,21 @@ We have consider the following three types noise that can be added to data:
 * Additive noise
 * Salt and pepper noise
 * Multiplicative noise 
+* Structural noise
 
 The aforesaid types of noise have been implemented in the library.
 
 ## How to generate any of these types of noise ##
 
 ```c
-void addNoiseToImage(dataType ** array3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType density, const NoiseType method)
+void addNoiseToImage(dataType ** array3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, const NoiseParameters parameters, const NoiseType method)
 ```
 
 * array3DPtr – pointer to 3D array that contains the input image to be noised
 * xDim - length of the 3D array
 * yDim - width  of the 3D array
 * zDim - height of the 3D array
-* density – constant which determines the intensity of the noise to be added
+* [NoiseParameters](https://github.com/ImageInLib/ImageInLib/wiki/NoiseParameters) - structure that contains the parameters specific to the each noise type
 * [NoiseType](https://github.com/ImageInLib/ImageInLib/wiki/NoiseType) - this specifies the type noise to be added
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
@@ -31,7 +32,7 @@ int main()
    	// Preparation of input
    	// ...
    	// Apply filter to image …
- 	addNoiseToImage(array3DPtr, xDim, yDim, zDim, density, SALT_AND_PEPPER);
+ 	addNoiseToImage(array3DPtr, xDim, yDim, zDim, noiseParameter, noiseType);
    	// Store or use the results elsewhere
    	// ...
    	return EXIT_SUCCESS;
