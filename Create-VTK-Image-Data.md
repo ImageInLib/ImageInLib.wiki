@@ -58,6 +58,15 @@ int createVtkImageData(vtkImageData * imageData, Vtk_File_Info * vtkInfo)
 		fillPtr(ptr, vtkInfo);
 		break;
 	}
+        case dta_Shrt:
+	{
+		imageData->AllocateScalars(VTK_SHORT, 1);
+		// Assign the Data Pointer
+		short* ptr = (short*)imageData->GetScalarPointer();
+		// Fill in the data
+		fillPtr(ptr, vtkInfo);
+		break;
+	}
 	default:
 		break;
 	}
