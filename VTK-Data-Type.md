@@ -5,6 +5,7 @@ The data type supported by the vtk are
 * Unsigned Int
 * Float
 * Double
+* Short
 
 They are defined in the VtkDataType Enum.
 
@@ -14,6 +15,7 @@ typedef enum {
 	dta_Int,
 	dta_UInt,
 	dta_Flt,
-	dta_Dbl
+	dta_Dbl,
+        dta_Shrt
 } VtkDataType;
 ```
