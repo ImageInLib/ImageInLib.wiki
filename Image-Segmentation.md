@@ -1,7 +1,6 @@
 Two methods of segmentation have been considered:
 
 * SUBSURF segmentation method
-* ATLAS based segmentation method
 
 However, only SUBSURF segmentation model has been implemented in the library.
 
