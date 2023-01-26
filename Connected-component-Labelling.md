@@ -18,7 +18,7 @@ bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArr
 To call the connected-components labeling function , pass the inputs to the function as shown below:
 
 ```c
-"Labelling.h" // Required!
+#include "Labelling.h" // Required!
  
 int main()
 {
