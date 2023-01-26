@@ -1,1 +1,6 @@
 Image interpolation occurs in all digital photos at some stage. It happens anytime you resize or remap your image from one pixel/voxel grid to another. Image resizing is necessary when you need to increase or decrease the total number of pixels/voxels. Here we increase the number of voxels by adding new slices in order to make voxel as cube.
+
+We have consider the following two types of interpolation for how images:
+
+* linear interpolation
+* nearest neighbor interpolation
