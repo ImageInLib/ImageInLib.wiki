@@ -1,1 +1,1 @@
-bla bla
+Image interpolation occurs in all digital photos at some stage. It happens anytime you resize or remap your image from one pixel grid to another. Image resizing is necessary when you need to increase or decrease the total number of pixels.
