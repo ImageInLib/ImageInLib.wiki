@@ -9,7 +9,7 @@ Connected-component labeling is used in [computer vision](https://en.wikipedia.o
 bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArray, const size_t length, const size_t width, const size_t height, dataType object);
 ```
 
-* ImageData – the input image structure that will hold the content of file to be labeled (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* ImageData – the input image structure that will hold the content of image to be labeled (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
 * segmentedImage - structure to hold label of the different regions (defined as int **)
 * statusArray - structure to hold the status (processed or not) of each pixel (defined as bool **)
