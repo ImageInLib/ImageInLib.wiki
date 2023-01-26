@@ -1,1 +1,1 @@
-bla bla
+Morphology is a set of image processing operations that process images based on shapes. In a morphological filter, each pixel in the image is adjusted based on the value of other pixels in its neighborhood.
