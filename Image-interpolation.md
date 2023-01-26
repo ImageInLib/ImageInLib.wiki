@@ -38,6 +38,9 @@ nearestNeighborInterpolation(dataType ** originalImage, dataType ** newImage, si
 
 To call the nearest neighbor interpolation of image, pass the inputs to the function as shown below:
 
+```c
+#include "imageInterpolation.h" // Required!
+
 int main()
 {
    	// Preparation of containers
