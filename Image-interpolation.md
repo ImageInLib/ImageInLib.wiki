@@ -29,3 +29,9 @@ int main()
    	return EXIT_SUCCESS;
 }
 ```
+
+## How to interpolate an image by nearest neighbor ##
+
+```c
+bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t imageLength, size_t imageWidth, size_t imageHeight,dataType originalSpacing, dataType newSpacing);
+```
