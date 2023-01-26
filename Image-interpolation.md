@@ -8,5 +8,20 @@ We have consider the following two types of interpolation for how images:
 ## How to interpolate an image by linear interpolation ##
 
 ```c
-bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t length, size_t width, height, dataType originalSpacing, dataType newSpacing);
+bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t length, size_t width, size_t height, dataType originalSpacing, dataType newSpacing);
+```
+
+To call the linear interpolation of image, pass the inputs to the function as shown below:
+
+```c
+#include "imageInterpolation.h" // Required!
+ 
+int main()
+{
+   	// Preparation of containers
+   	// ...
+ 	linear2dInterpolation(originalImage, newImage, length, width, height, originalSpacing, newSpacing);
+   	// ...
+   	return EXIT_SUCCESS;
+}
 ```
