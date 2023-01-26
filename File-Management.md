@@ -48,3 +48,18 @@ int main()
    	return EXIT_SUCCESS;
 }
 ```
+
+To call the save3dArrayRAW with the template version, pass the inputs to the function as shown below:
+
+```c
+#include "template_functions.h" // Required!
+ 
+int main()
+{
+   	// Preparation of input
+   	// ...
+ 	save3dArrayRAW<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
+   	// ...
+   	return EXIT_SUCCESS;
+}
+```
