@@ -14,3 +14,18 @@ bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArr
 * segmentedImage - contain the label of the diffent regions
 * statusArray - contain the status of each pixel (processed or not)
 * object : foreground or background pixel
+
+To call the connected-components labeling function , pass the inputs to the function as shown below:
+
+```c
+"Labelling.h" // Required!
+ 
+int main()
+{
+   	// Preparation of containers
+   	// ...
+ 	labelling3D(imageDataPtr, segmentedImage, statusArray, length, width, height, object);
+   	// ...
+   	return EXIT_SUCCESS;
+}
+```
