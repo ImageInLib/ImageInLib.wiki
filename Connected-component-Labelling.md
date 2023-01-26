@@ -11,5 +11,6 @@ bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArr
 
 * ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
-* segmentedImage
-* statusArray
+* segmentedImage - contain the label of the diffent regions
+* statusArray - contain the status of each pixel (processed or not)
+* object : foreground or background pixel
