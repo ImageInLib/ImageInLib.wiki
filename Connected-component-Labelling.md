@@ -1,3 +1,10 @@
 Connected-component labeling, blob extraction, region labeling, or region extraction is an algorithmic application of [graph theory](https://en.wikipedia.org/wiki/Graph_theory), where subsets of [connected components](https://en.wikipedia.org/wiki/Connected_component_(graph_theory)) are uniquely labeled based on a given [heuristic](https://en.wikipedia.org/wiki/Heuristic).
 
 Connected-component labeling is used in [computer vision](https://en.wikipedia.org/wiki/Computer_vision) to detect connected [regions](https://en.wikipedia.org/wiki/Region) in [binary](https://en.wikipedia.org/wiki/Binary_image) [digital images](https://en.wikipedia.org/wiki/Digital_image).
+
+## How to label regions in given image ##
+
+
+```c
+bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArray, const size_t length, const size_t width, const size_t height, dataType object);
+```
