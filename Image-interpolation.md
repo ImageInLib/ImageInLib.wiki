@@ -33,5 +33,17 @@ int main()
 ## How to interpolate an image by nearest neighbor ##
 
 ```c
-bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t imageLength, size_t imageWidth, size_t imageHeight,dataType originalSpacing, dataType newSpacing);
+nearestNeighborInterpolation(dataType ** originalImage, dataType ** newImage, size_t length, size_t width, size_t height, dataType originalSpacing, dataType newSpacing);
+```
+
+To call the nearest neighbor interpolation of image, pass the inputs to the function as shown below:
+
+int main()
+{
+   	// Preparation of containers
+   	// ...
+ 	nearestNeighborInterpolation(originalImage, newImage, length, width, height, originalSpacing, newSpacing);
+   	// ...
+   	return EXIT_SUCCESS;
+}
 ```
