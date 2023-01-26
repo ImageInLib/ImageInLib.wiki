@@ -8,3 +8,7 @@ Connected-component labeling is used in [computer vision](https://en.wikipedia.o
 ```c
 bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArray, const size_t length, const size_t width, const size_t height, dataType object);
 ```
+
+* imageDataPtr
+* segmentedImage
+* statusArray
