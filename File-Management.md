@@ -33,3 +33,18 @@ int main()
 ```
 
 * In addition to general data type [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType), we also have the template version of loading and saving of raw file function. That template version allows to processed more data type (short, unsigned int, int, ...)  
+
+To call the load3dArrayRAW with the template version, pass the inputs to the function as shown below:
+
+```c
+#include "template_functions.h" // Required!
+ 
+int main()
+{
+   	// Preparation of input
+   	// ...
+ 	load3dArrayRAW<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
+   	// ...
+   	return EXIT_SUCCESS;
+}
+```
