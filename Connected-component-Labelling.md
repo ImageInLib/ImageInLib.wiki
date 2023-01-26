@@ -11,8 +11,8 @@ bool labelling3D(dataType** imageDataPtr, int** segmentedImage, bool** statusArr
 
 * ImageData – the input image structure that will hold the content of file to be labeled (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * Image data dimension (3D) which comprises the following: height, length and width
-* segmentedImage - structure to hold label of the different regions (defined as [int] **)
-* statusArray - structure to hold the status (processed or not) of each pixel (defined as [int] **)
+* segmentedImage - structure to hold label of the different regions (defined as int **)
+* statusArray - structure to hold the status (processed or not) of each pixel (defined as bool **)
 * object : foreground or background pixel
 
 To call the connected-components labeling function , pass the inputs to the function as shown below:
