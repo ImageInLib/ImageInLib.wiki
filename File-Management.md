@@ -32,7 +32,7 @@ int main()
 }
 ```
 
-* In addition to general data type [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType), we have template functions to load and save raw file. The template version allows to processed more data type (short, unsigned int, int, ...)  
+* In addition to general data type [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType), we have template functions to load and save raw file. The template version allows to process more data type (short, unsigned int, int, ...)  
 
 To call the load3dArrayRAW with the template version, pass the inputs to the function as shown below:
 
