@@ -4,3 +4,9 @@ We have consider the following two types of interpolation for how images:
 
 * linear interpolation
 * nearest neighbor interpolation
+
+## How to interpolate an image by linear interpolation ##
+
+```c
+bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t length, size_t width, height, dataType originalSpacing, dataType newSpacing);
+```
