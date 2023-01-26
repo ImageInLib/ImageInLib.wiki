@@ -49,7 +49,7 @@ int main()
 }
 ```
 
-To call the save3dArrayRAW with the template version, pass the inputs to the function as shown below:
+To call the store3dRawData with the template version, pass the inputs to the function as shown below:
 
 ```c
 #include "template_functions.h" // Required!
@@ -58,7 +58,7 @@ int main()
 {
    	// Preparation of input
    	// ...
- 	save3dArrayRAW<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
+ 	store3dRawData<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
    	// ...
    	return EXIT_SUCCESS;
 }
