@@ -31,3 +31,5 @@ int main()
    	return EXIT_SUCCESS;
 }
 ```
+
+* In addition to general data type 
