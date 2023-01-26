@@ -11,6 +11,10 @@ We have consider the following two types of interpolation for how images:
 bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t length, size_t width, size_t height, dataType originalSpacing, dataType newSpacing);
 ```
 
+* originalImage – the input image structure that will be interpolated (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* newImage - the interpolated image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* Image data dimension (3D) which comprises the following: height, length and width
+
 To call the linear interpolation of image, pass the inputs to the function as shown below:
 
 ```c
