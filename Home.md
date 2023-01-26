@@ -16,7 +16,7 @@ The following image processing techniques have been implemented in the library:
 * [Shape generation](https://github.com/ImageInLib/ImageInLib/wiki/Shape-Generation)
 * [Statistical shape analysis](https://github.com/ImageInLib/ImageInLib/wiki/Statistical%20Shape%20Analysis)
 * [Connected-component Labelling](https://github.com/ImageInLib/ImageInLib/wiki/Connected-component-Labelling)
-* [Image interpolation]
+* [Image interpolation](https://github.com/ImageInLib/ImageInLib/wiki/Image-interpolation)
 
 We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Library)** imaging library which offers support for reading and storing vtk files. Our chosen data format is vtk.
 
