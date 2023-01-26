@@ -1,6 +1,6 @@
 # ImageInLife Image Processing Library
 
-**ImageInLib** is an image processing library created by the [ImageInLife](http://imageinlife.eu) teams from [TatraMed Software s.r.o](https://tatramed.sk) and [Slovak University of Technology](https://www.stuba.sk) for the **Training European Experts in Multilevel Bioimaging, Analysis and Modelling of Vertebrate Development and Disease**. The current version include some updates
+**ImageInLib** is an image processing library created by the [ImageInLife](http://imageinlife.eu) teams from [TatraMed Software s.r.o](https://tatramed.sk) and [Slovak University of Technology](https://www.stuba.sk) for the **Training European Experts in Multilevel Bioimaging, Analysis and Modelling of Vertebrate Development and Disease**. The current version include some additions and updates from the [INFLANET](http://inflanet.eu). The updates support more image processing applications.
 
 ## Features of the **ImageInLib**
 
