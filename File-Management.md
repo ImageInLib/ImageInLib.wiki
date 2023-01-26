@@ -43,7 +43,7 @@ int main()
 {
    	// Preparation of input
    	// ...
- 	load3dArrayRAW<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
+ 	load3dArrayRAW<data type>(imageDataPtr, length, width, height, pathPtr);
    	// ...
    	return EXIT_SUCCESS;
 }
@@ -58,7 +58,7 @@ int main()
 {
    	// Preparation of input
    	// ...
- 	store3dRawData<data type>(imageDataPtr, xDim, yDim, zDim, pathPtr);
+ 	store3dRawData<data type>(imageDataPtr, length, width, height, pathPtr);
    	// ...
    	return EXIT_SUCCESS;
 }
