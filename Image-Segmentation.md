@@ -1,8 +1,9 @@
-Two methods of segmentation have been considered:
+Three methods of segmentation have been considered:
 
 * SUBSURF segmentation method
+* GSUBSURF segmentation method
 
-However, only SUBSURF segmentation model has been implemented in the library.
+However, only SUBSURF and GSUBSURF segmentation model has been implemented in the library.
 
 ## How to apply the SUBSURF segmentation model ##
 
