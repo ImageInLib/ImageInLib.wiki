@@ -14,13 +14,13 @@ The aforementioned filter have been implemented in the library.
 ## How to apply these filters ##
 
 ```c
-void filterImage(Image_Data inputImageData, Filter_Parameters filterParameters, const size_t maxNumberOfSolverIteration,
+void filterImage(Image_Data inputImageData, FilterParameters filterParameters, const size_t maxNumberOfSolverIteration,
 dataType  coef, dataType  eps2, size_t numberOfTimeStep, const FilterMethod method)
 ```
 
 * inputImageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
 * [FilterMethod](https://github.com/ImageInLib/ImageInLib/wiki/FilterMethod) - the structure that contains the various types of filters implemented in the library
-* [Filter_Parameters](https://github.com/ImageInLib/ImageInLib/wiki/Filter_Parameters) – a struct that stores parameters needed for filteration:
+* [FilterParameters](https://github.com/ImageInLib/ImageInLib/wiki/FilterParameters) – a struct that stores parameters needed for filteration:
 
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
  
