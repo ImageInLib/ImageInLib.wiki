@@ -1,3 +1,5 @@
+Two important interpolation methods are implemented in the Library :
+
 ```c
 typedef enum
 	{
