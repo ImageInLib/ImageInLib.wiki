@@ -1,19 +1,20 @@
-Image interpolation occurs in all digital photos at some stage. It happens anytime you resize or remap your image from one pixel/voxel grid to another. Image resizing is necessary when you need to increase or decrease the total number of pixels/voxels. Here we increase the number of voxels by adding new slices in order to make voxel as cube.
+Image interpolation occurs in all digital photos at some stage. It happens anytime you resize or remap your image from one pixel/voxel grid to another. Image resizing is necessary when you need to increase or decrease the total number of pixels/voxels.
 
 We have consider the following two types of interpolation for our images:
 
-* linear interpolation
+* bilinear interpolation
+* trilinear interpolation
 * nearest neighbor interpolation
 
-## How to interpolate an image by linear interpolation ##
+## How to interpolate 3D patient image ##
 
 ```c
-bool linear2dInterpolation(dataType** originalImage, dataType** newImage, size_t length, size_t width, size_t height, dataType originalSpacing, dataType newSpacing);
+bool imageInterpolation3D(Image_Data src_image, Image_Data dest_image, interpolationMethod method);
 ```
 
-* originalImage – the input image structure that will be interpolated (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
-* newImage - the interpolated image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
-* Image data dimension (3D) which comprises the following: height, length and width
+* src_image – the input image structure that will be interpolated (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* dest_image - the interpolated image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
+* interpolationMethod
 
 To call the linear interpolation of image, pass the inputs to the function as shown below:
 
