@@ -1,4 +1,4 @@
-The Image_Data struct is defined as:
+The Image_Data structure for 3D images is defined as:
 
 ```c
 typedef struct {
@@ -11,6 +11,7 @@ typedef struct {
 } Image_Data;
 ```
 
+The Image_Data2D structure for 2D images is defined as:
 
 ```c
 typedef struct {
