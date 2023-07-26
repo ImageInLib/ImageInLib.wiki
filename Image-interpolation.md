@@ -16,7 +16,7 @@ bool imageInterpolation3D(Image_Data src_image, Image_Data dest_image, interpola
 * dest_image - the interpolated image structure (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure))
 * method - interpolation method (defined as [interpolationMethod](https://github.com/ImageInLib/ImageInLib/wiki/InterpolationMethod))
 
-To call the linear interpolation of image, pass the inputs to the function as shown below:
+To call the image interpolation function, pass the inputs to the function as shown below:
 
 ```c
 #include "imageInterpolation.h" // Required!
@@ -25,19 +25,19 @@ int main()
 {
    	// Preparation of containers
    	// ...
- 	linear2dInterpolation(originalImage, newImage, length, width, height, originalSpacing, newSpacing);
+        imageInterpolation3D(src_image, dest_image, method);
    	// ...
    	return EXIT_SUCCESS;
 }
 ```
 
-## How to interpolate an image by nearest neighbor ##
+## How to interpolate 2D patient image ##
 
 ```c
-nearestNeighborInterpolation(dataType ** originalImage, dataType ** newImage, size_t length, size_t width, size_t height, dataType originalSpacing, dataType newSpacing);
+bool imageInterpolation2D(Image_Data2D src_image, Image_Data2D dest_image, interpolationMethod method);
 ```
 
-To call the nearest neighbor interpolation of image, pass the inputs to the function as shown below:
+To call the nearest interpolation for 2D image, pass the inputs to the function as shown below:
 
 ```c
 #include "imageInterpolation.h" // Required!
@@ -46,7 +46,7 @@ int main()
 {
    	// Preparation of containers
    	// ...
- 	nearestNeighborInterpolation(originalImage, newImage, length, width, height, originalSpacing, newSpacing);
+ 	imageInterpolation2D(src_image, dest_image, method);
    	// ...
    	return EXIT_SUCCESS;
 }
