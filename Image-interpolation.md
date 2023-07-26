@@ -37,7 +37,11 @@ int main()
 bool imageInterpolation2D(Image_Data2D src_image, Image_Data2D dest_image, interpolationMethod method);
 ```
 
-To call the nearest interpolation for 2D image, pass the inputs to the function as shown below:
+* src_image – the input image structure that will be interpolated (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) )
+* dest_image - the interpolated image structure (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure))
+* method - interpolation method (defined as [interpolationMethod](https://github.com/ImageInLib/ImageInLib/wiki/InterpolationMethod))
+
+To call the interpolation function for 2D image, pass the inputs to the function as shown below:
 
 ```c
 #include "imageInterpolation.h" // Required!
