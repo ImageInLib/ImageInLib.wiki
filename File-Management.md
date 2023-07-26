@@ -32,7 +32,11 @@ int main()
 }
 ```
 
-* In addition to general data type [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType), we have template functions to load and save raw file. The template version allows to process more data type (short, unsigned int, int, ...)  
+* In addition to general data type [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType), we have template functions to load and save raw file. The template version allows to process more data type (double, short, unsigned int, int, ...)  
+
+```c
+bool manageRAWFile3D(T** imageDataPtr, const size_t length, const size_t width, const size_t height, const char* pathPtr, Operation operation, bool revert);
+```
 
 To call the manageRAWFile3D with the template version, pass the inputs to the function as shown below:
 
