@@ -11,4 +11,16 @@ typedef struct {
 } Image_Data;
 ```
 
+
+```c
+typedef struct {
+	// Image Dimensions
+	size_t length, width; // Absolute Dimension
+	dataType* imageDataPtr; // Image Data Containers
+	Point2D origin; // image origin
+	PixelSpacing spacing; // pixel size
+	OrientationMatrix2D orientation;
+} Image_Data2D;
+```
+
 Read more about [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
