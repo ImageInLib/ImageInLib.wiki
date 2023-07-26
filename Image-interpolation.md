@@ -14,7 +14,7 @@ bool imageInterpolation3D(Image_Data src_image, Image_Data dest_image, interpola
 
 * src_image – the input image structure that will be interpolated (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
 * dest_image - the interpolated image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
-* interpolationMethod - interpolation method ((https://github.com/ImageInLib/ImageInLib/wiki/InterpolationMethod) **)
+* method - interpolation method (defined as [interpolationMethod](https://github.com/ImageInLib/ImageInLib/wiki/InterpolationMethod) **)
 
 To call the linear interpolation of image, pass the inputs to the function as shown below:
 
