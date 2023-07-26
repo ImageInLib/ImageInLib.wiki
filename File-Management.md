@@ -5,7 +5,7 @@ Two file operations has been implemented:
 
 ```c
 bool manageFile(dataType  ** imageDataPtr, const size_t length, const size_t width,
-	const size_t height, unsigned char * pathPtr, operationType operation, loadDataType dType, storageFlags flags
+	const size_t height, unsigned char * pathPtr, operationType operation, loadDataType dType, storageFlags flags)
 ```
 
 * ImageData – the input image structure that will hold the content of file to be loaded or stored (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) **)
