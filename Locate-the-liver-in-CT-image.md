@@ -13,7 +13,7 @@ Loading : File > Import > Image Sequence > dicom repository
  
 Saving :  File > Save As > Raw Data.
 
-## How to perform threshold with the library ##
+## How to perform threshold ##
 
 ```c
 bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType thres_min, dataType thres_max, dataType backGround, dataType foreGround)
