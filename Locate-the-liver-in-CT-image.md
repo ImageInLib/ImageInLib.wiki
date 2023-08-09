@@ -6,3 +6,5 @@ To locate the Liver from CT data we performed the following steps :
 * Threshold according Liver CT informations
 * Distance map on thresholded data
 * Locate the point with the highest distance
+
+## How to create raw data from DICOM ##
