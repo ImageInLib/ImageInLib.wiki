@@ -40,3 +40,5 @@ int main()
 }
 ```
 
+## How to perform distance map ##
+
