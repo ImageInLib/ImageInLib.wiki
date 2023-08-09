@@ -16,6 +16,22 @@ Saving :  File > Save As > Raw Data.
 ## How to perform threshold with the library ##
 
 ```c
-bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType thres_min, dataType thres_max, dataType backGround, dataType forGround)
+bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType thres_min, dataType thres_max, dataType backGround, dataType foreGround)
+```
+
+```c
+#include "thresholding.h" // Required!
+
+int main()
+{
+	// Preparation of input
+	//.....
+	// Calls function to treshold
+	thresholding3dFunctionN(image3DPtr, xDim, yDim, zDim, thres_min, thres_max, background, foreground);
+	// store Results or use them in another function
+	//.....
+
+	return 0;
+}
 ```
 
