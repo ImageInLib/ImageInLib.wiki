@@ -12,3 +12,6 @@ To locate the Liver from CT data we performed the following steps :
 Loading : File > Import > Image Sequence > dicom repository
  
 Saving :  File > Save As > Raw Data.
+
+## How to perform threshold with the library ##
+
