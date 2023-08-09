@@ -19,10 +19,10 @@ Saving :  File > Save As > Raw Data.
 bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType thres_min, dataType thres_max, dataType backGround, dataType foreGround)
 ```
 
-* image3DPtr defined as [dataType**]() : pointer to hold the input image and the thresholded image
-* const size_t xDim, yDim, zDim : image dimension
-* dataType thres_min, thres_min : define the range of thresholding
-* dataType backGround, foreGround : define the component of the binary(thresholded) image
+* image3DPtr defined as [dataType**](https://github.com/ImageInLib/ImageInLib/wiki/dataType) : pointer to hold the input image and the thresholded image
+* xDim, yDim, zDim : image dimension
+* thres_min, thres_min defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType): the range of thresholding
+* backGround, foreGround defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) : the components of the binary(thresholded) image
 
 ```c
 #include "thresholding.h" // Required!
