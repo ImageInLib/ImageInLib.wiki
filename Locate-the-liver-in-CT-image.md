@@ -46,3 +46,5 @@ The description of the function to compute distance map is [here](https://github
 
 ## How to find the approximative Liver's Centroid ##
 
+The distance map gives the distance of each point to the closest edge. So as the Liver is the largest solid internal organ, and the threshold is performed according the Liver pixel value range, then we have the point with the highest distance in the distance map is an [approximation] of the Liver's centroid. 
+
