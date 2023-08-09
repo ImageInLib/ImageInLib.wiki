@@ -1,1 +1,1 @@
-Locate the liver
+The Liver is the largest solid internal organ in it is involved with almost all of the biochemical pathways that allow growth, fight disease, supply nutrients, provide energy and aid reproduction. Liver segmentation is crucial for several reasons like Assistance in the diagnosis of disease or Assessing therapy response. 
