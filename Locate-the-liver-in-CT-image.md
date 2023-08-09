@@ -21,8 +21,8 @@ bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const siz
 
 * image3DPtr defined as [dataType**](https://github.com/ImageInLib/ImageInLib/wiki/dataType) : pointer to hold the input image and the thresholded image
 * xDim, yDim, zDim : image dimension
-* thres_min, thres_min defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType): the range of thresholding
-* backGround, foreGround defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) : the components of the binary(thresholded) image
+* thres_min, thres_min : the range of thresholding
+* backGround, foreGround : the components of the binary(thresholded) image
 
 ```c
 #include "thresholding.h" // Required!
