@@ -8,3 +8,5 @@ To locate the Liver from CT data we performed the following steps :
 * Locate the point with the highest distance
 
 ## How to create raw data from DICOM with ImageJ ##
+
+In ImageJ we do File > import > image sequence > 
