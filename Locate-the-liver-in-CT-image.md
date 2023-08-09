@@ -44,5 +44,5 @@ int main()
 
 The description of the function to compute distance map is [here](https://github.com/ImageInLib/ImageInLib/wiki/Computing-distance-function-on-a-pixel-based-grid)
 
-## How to find the approxitive Liver's Centroid ##
+## How to find the approximative Liver's Centroid ##
 
