@@ -51,6 +51,7 @@ int main()
 2D slice of sphere after filteration using regularized Perona-Malik filter
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/2D%20slice%20of%20sphere%20after%20filteration.png)
+![](https://github.com/KonanAl/ImageInLib/blob/master/2D%20slice%20of%20sphere%20after%20filteration.png)
 
 ## References ##
 
