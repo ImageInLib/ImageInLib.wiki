@@ -42,3 +42,5 @@ int main()
 
 ## How to perform distance map ##
 
+The description of function to compute distance map is ([here] https://github.com/ImageInLib/ImageInLib/wiki/Computing-distance-function-on-a-pixel-based-grid)
+
