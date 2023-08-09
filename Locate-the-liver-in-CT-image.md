@@ -3,7 +3,7 @@ The Liver is the largest solid internal organ in it is involved with almost all 
 To locate the Liver from CT data we performed the following steps : 
 
 * Create .raw data from DICOM data
-* Threshold according Liver CT [Hounsfield Scale](https://en.wikipedia.org/wiki/Hounsfield_scale)
+* Threshold according Liver [Hounsfield Scale](https://en.wikipedia.org/wiki/Hounsfield_scale)
 * Distance map on thresholded data
 * Locate the point with the highest distance
 
