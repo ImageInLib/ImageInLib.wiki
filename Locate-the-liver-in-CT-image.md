@@ -9,4 +9,5 @@ To locate the Liver from CT data we performed the following steps :
 
 ## How to create raw data from DICOM with ImageJ ##
 
-In ImageJ we do File > import > image sequence > 
+In ImageJ we do : File > Import > Image Sequence > . At this step we will to set the dicom repository. 
+After loading, we save it as follow :  File > Save As > Raw Data.
