@@ -50,7 +50,7 @@ The distance map gives the distance of each point to the closest edge. So as the
 
 ## Examples ##
 
-2D Slice of CT data in showing large surface of the Liver
+2D Slice of CT data showing large surface of the Liver
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/Liver3.png)
 
