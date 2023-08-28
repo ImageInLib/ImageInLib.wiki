@@ -5,6 +5,7 @@ typedef enum
 typedef struct
 {
     SUBSURF_MODEL = 1,
-    GSUBSURF_MODEL
+    GSUBSURF_MODEL,
+
 } SegmentationMethod;
 ```
