@@ -34,6 +34,11 @@ int main()
 {
 	// Preparation of input
 	//.....
+        // Calls function to load the image (patient CT image)
+        manageFile(inputImageData, length, width, height, inputDataFile, LOAD_DATA_RAW);
+        //.....
+        
+        //.....
 	// Calls function to treshold
 	thresholding3dFunctionN(image3DPtr, xDim, yDim, zDim, thres_min, thres_max, background, foreground);
 	// store Results or use them in another function
