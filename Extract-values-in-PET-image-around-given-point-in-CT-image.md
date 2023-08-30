@@ -1,4 +1,5 @@
-As part of the [INFLANET](https://www.inflanet.eu) project, we want to assess on [vasculitis](https://www.nhs.uk/conditions/vasculitis/). The current approach is time consuming and results are based on practician experience. Our investigation is dedicated to automatize the diagnosis in order to make it faster with less human interactions.
+As part of the [INFLANET](https://www.inflanet.eu) project, we want to assess on [vasculitis](https://www.nhs.uk/conditions/vasculitis/). The current approach is time consuming and results are based on human vision. Our investigation is dedicated to automatize the diagnosis in order to make it faster with less human interactions. To implement the current approach [1](https://doi.org/10.1007/s00259-018-3973-8), we need to locate or segment the liver in CT/PET. We then find the centroid of the segmented liver, a region of interest is segmented around the centroid and SUV values are compared   
+
 
 ## References ##
 
