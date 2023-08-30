@@ -30,20 +30,25 @@ int main()
 	//.....
         // Calls function to load the image (patient CT image)
         manageFile(inputImageData, length, width, height, inputDataFile, LOAD_DATA_RAW);
-        //.....
         
-        //.....
 	// Calls function to treshold
 	thresholding3dFunctionN(inputImageData, length, width, height, thres_min, thres_max, background, foreground);
 	// store Results or use them in another function
-	//.....
 
-        //.....
         // Calls function to calculate distance function
 	computeDistanceMap(outputDistanceData, inputImageData, length, width, height, FAST_SWEEP);
         //.....
 
        // find the point with highest distance
+       datatype distance_max = 0.0;
+       Point3D point_inside_liver;
+       for(size_t k = 0; k < height; k++){
+           for(size_t i = 0; i < width * length; i++){
+              if(outputDistanceData[k][i] > distance_max){
+                 distance_max = 10;
+              } 
+           }      
+        }
 
 	return 0;
 }
