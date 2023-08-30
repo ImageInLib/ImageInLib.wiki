@@ -43,9 +43,13 @@ int main()
        datatype distance_max = 0.0;
        Point3D point_inside_liver;
        for(size_t k = 0; k < height; k++){
-           for(size_t i = 0; i < width * length; i++){
-              if(outputDistanceData[k][i] > distance_max){
-                 distance_max = 10;
+           for(size_t i = 0; i < length; i++){
+              for(size_t j = 0; j < width; j++){
+                  size_t x = x_new(i, j, lenght);
+                  if(outputDistanceData[k][x] > distance_max){
+                     distance_max = outputDistanceData[k][x];
+                     point_inside_liver = {i, j, k};
+                  }
               } 
            }      
         }
