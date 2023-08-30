@@ -12,6 +12,7 @@ To locate the Liver from CT data we performed the following steps :
 [DICOM](https://en.wikipedia.org/wiki/DICOM) is the standard for the communication and management of medical imaging information and related data. DICOM is a complex file format which contains patient personal information and information about the imaging modalities. For the purpose of anonymisation and simplicity, we will just extract image pixel intensity from DICOM files. 
 
 Loading : File > Import > Image Sequence > dicom repository
+
 Saving :  File > Save As > Raw Data.
 
 ## How to perform threshold ##
