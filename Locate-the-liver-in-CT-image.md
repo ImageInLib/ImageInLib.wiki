@@ -27,6 +27,7 @@ bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const siz
 * backGround, foreGround : the components of the binary(thresholded) image
 
 ```c
+#include "file.h" // Required!
 #include "thresholding.h" // Required!
 
 int main()
