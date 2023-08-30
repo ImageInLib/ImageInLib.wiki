@@ -9,7 +9,7 @@ To locate the Liver from CT data we performed the following steps :
 
 ## How to extract image data from DICOM files with ImageJ ##
 
-Digital Imaging and Communications in Medicine ([DICOM])(https://en.wikipedia.org/wiki/DICOM) is the standard for the communication and management of medical imaging information and related data.
+[DICOM](https://en.wikipedia.org/wiki/DICOM) or Digital Imaging and Communications in Medicine  is the standard for the communication and management of medical imaging information and related data.
 
 Loading : File > Import > Image Sequence > dicom repository
  
