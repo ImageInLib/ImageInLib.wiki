@@ -1,1 +1,1 @@
-the folowing
+the following
