@@ -1,1 +1,1 @@
-the folowing
+As part of the [INFLANET](inflanet.eu) project, we want to assess on [vasculitis](https://www.nhs.uk/conditions/vasculitis/). The current approach is time consuming and results are based on practician experience. Our investigation is dedicated to automatize the diagnosis in order to make faster with less human interactions.
