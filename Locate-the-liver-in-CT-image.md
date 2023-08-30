@@ -43,6 +43,8 @@ int main()
 	computeDistanceMap(outputDistanceData, inputImageData, length, width, height, FAST_SWEEP);
         //.....
 
+       // find the point with highest distance
+
 	return 0;
 }
 ```
