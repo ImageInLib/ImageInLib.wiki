@@ -25,6 +25,8 @@ All the implementations are for **3D data** and uses the **C/C++** language. To 
 
 ## **ImageInLib** use cases
 * [Locate the Liver in Patient CT image](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image)
+* [Segment the liver in Patient CT image by threshold, morphological operation and Labeling]()
+* [Extract SUV value around the liver centroid in Patient PET image]()
 
 ### How To Use
 
