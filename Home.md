@@ -18,13 +18,13 @@ The following image processing techniques have been implemented in the library:
 * [Connected-component Labelling](https://github.com/ImageInLib/ImageInLib/wiki/Connected-component-Labelling)
 * [Image interpolation](https://github.com/ImageInLib/ImageInLib/wiki/Image-interpolation)
 * [Morphological filters (changes)](https://github.com/ImageInLib/ImageInLib/wiki/Morphological-filters-(changes))
-* [Locate the Liver in Patient CT image](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image)
 
 We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Library)** imaging library which offers support for reading and storing vtk files. Our chosen data format is vtk.
 
 All the implementations are for **3D data** and uses the **C/C++** language. To use various functionalities please visit their respective pages.
 
 ## **ImageInLib** use cases
+* [Locate the Liver in Patient CT image](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image)
 
 ### How To Use
 
