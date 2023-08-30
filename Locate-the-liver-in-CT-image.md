@@ -2,9 +2,9 @@ The Liver is the largest solid internal organ in the body. It is involved with a
 
 To locate the Liver from CT data we performed the following steps : 
 
-* Extract image data (pixels value) from DICOM data
+* Extract image data (pixels value) from [DICOM](https://en.wikipedia.org/wiki/DICOM) data
 * Threshold according Liver [Hounsfield Scale](https://en.wikipedia.org/wiki/Hounsfield_scale). It is important to avoid holes inside the Liver, so for our work, we extended the given value 60 HU to a new range including the value.  
-* Distance map on thresholded data
+* Distance map on binary image
 * Locate the point with the highest distance
 
 ## How to extract image data from DICOM files with ImageJ ##
