@@ -24,6 +24,8 @@ We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK
 
 All the implementations are for **3D data** and uses the **C/C++** language. To use various functionalities please visit their respective pages.
 
+## **ImageInLib** use cases
+
 ### How To Use
 
 To use this library, you must have an **existing C/C++ solution!**
