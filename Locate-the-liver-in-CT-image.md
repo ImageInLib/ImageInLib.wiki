@@ -15,16 +15,7 @@ Loading : File > Import > Image Sequence > dicom repository
 
 Saving :  File > Save As > Raw Data.
 
-## How to perform threshold ##
-
-```c
-bool thresholding3dFunctionN(dataType** image3DPtr, const size_t xDim, const size_t yDim, const size_t zDim, dataType thres_min, dataType thres_max, dataType backGround, dataType foreGround)
-```
-
-* image3DPtr defined as [dataType**](https://github.com/ImageInLib/ImageInLib/wiki/dataType) : pointer to hold the input image and the thresholded image
-* xDim, yDim, zDim : image dimension
-* thres_min, thres_min : the range of thresholding
-* backGround, foreGround : the components of the binary(thresholded) image
+## How to find a point inside the liver from patient CT image ##
 
 ```c
 #include "file.h" // Required!
@@ -47,12 +38,6 @@ int main()
 	return 0;
 }
 ```
-
-## How to perform distance map ##
-
-The description of the function to compute distance map is [here](https://github.com/ImageInLib/ImageInLib/wiki/Computing-distance-function-on-a-pixel-based-grid)
-
-## How to find the approximative Liver's Centroid ##
 
 The distance map gives the distance of each point to the closest edge. So as the Liver is the largest solid internal organ, and the threshold is performed according the Liver pixel value range, then we have the point with the highest distance in the distance map is an approximation of the Liver's centroid. 
 
