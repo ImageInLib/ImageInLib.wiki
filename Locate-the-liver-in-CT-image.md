@@ -22,6 +22,7 @@ The distance map gives the distance of each point to the closest edge. So as the
 ```c
 #include "file.h" // Required!
 #include "thresholding.h" // Required!
+#include "distanceMaps.h" // Required!
 
 int main()
 {
