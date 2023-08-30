@@ -1,4 +1,4 @@
-The Liver is the largest solid internal organ in the body. It is involved with almost all of the biochemical pathways in human body. Liver segmentation is crucial for several reasons like Assistance in the diagnosis of disease or assessing therapy response. As part of the [INFLANET](https://inflanet.eu/) project, we are segmenting the Liver in order to assess on the vasculitis. Most of the segmentation approaches need a seed to be implemented. Here we are explaining how from patient CT [DICOM](https://en.wikipedia.org/wiki/DICOM) data we can locate the Liver and define seed for segmentation.
+The Liver is the largest solid internal organ in the body. It is involved with almost all of the biochemical pathways in human body. Liver segmentation is crucial for several reasons like assistance in the diagnosis of diseases or assessing therapy response. As part of the [INFLANET](https://inflanet.eu/) project, we are segmenting the Liver in order to assess on the vasculitis. Most of the segmentation approaches need a seed to be implemented. Here we are explaining how from patient CT [DICOM](https://en.wikipedia.org/wiki/DICOM) data we can locate the Liver and define seed for segmentation.
 
 To locate the Liver from CT data we performed the following steps : 
 
@@ -9,7 +9,7 @@ To locate the Liver from CT data we performed the following steps :
 
 ## How to extract image data from DICOM files with ImageJ ##
 
-[DICOM](https://en.wikipedia.org/wiki/DICOM) is the standard for the communication and management of medical imaging information and related data. DICOM is a complex file format which contains patient personal information and information about the imaging modalities. For the purpose of anonymisation and simplicity, we will just extract image pixel intensity from DICOM files. 
+[DICOM](https://en.wikipedia.org/wiki/DICOM) is the standard for the communication and management of medical imaging information and related data. DICOM is a complex file format which contains patient personal information and information about the imaging modalities. For the purpose of anonymization and simplicity, we will just extract image pixel intensity from DICOM files. 
 
 Loading : File > Import > Image Sequence > dicom repository
 
