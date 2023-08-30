@@ -1,1 +1,0 @@
-As part of the [INFLANET](https://inflanet.eu) project, we want to assess on [vasculitis](https://www.nhs.uk/conditions/vasculitis/)
