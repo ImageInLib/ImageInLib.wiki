@@ -31,7 +31,7 @@ int main()
         
         //.....
 	// Calls function to treshold
-	thresholding3dFunctionN(image3DPtr, xDim, yDim, zDim, thres_min, thres_max, background, foreground);
+	thresholding3dFunctionN(inputImageData, length, width, height, thres_min, thres_max, background, foreground);
 	// store Results or use them in another function
 	//.....
 
