@@ -23,9 +23,9 @@ We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK
 
 All the implementations are for **3D data** and uses the **C/C++** language. To use various functionalities please visit their respective pages.
 
-## **ImageInLib** use cases
+##  Use cases **ImageInLib**
 * [Locate the Liver in Patient CT image](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image)
-* [Segment the liver in Patient CT image by threshold, morphological operation and Labeling]()
+* [Segment the liver in Patient CT image by threshold, morphological operation and Labeling](https://github.com/ImageInLib/ImageInLib/wiki/Segment-the-liver-from-CT-data)
 * [Extract SUV value around the liver centroid in Patient PET image]()
 
 ### How To Use
