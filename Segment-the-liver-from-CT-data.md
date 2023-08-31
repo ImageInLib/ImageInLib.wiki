@@ -7,3 +7,11 @@ Our approach to segment the liver in CT data can be achieved in a few steps :
 * Apply [labelling](https://github.com/ImageInLib/ImageInLib/wiki/Connected-component-Labelling) on binary image to find the largest volume which is the liver
 
 ## Example of the liver's segmentation by our approach 
+
+2D Slice with the liver
+
+Binary image of the input image
+
+Binary image after erosion
+
+Result of segmentation after labelling
