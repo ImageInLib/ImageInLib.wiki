@@ -53,7 +53,7 @@ int main()
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/Liver3.png)
 
-Distance map of the initial 2D slice 
+Distance map of the initial 2D slice
  
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/Liver4.png)
 
