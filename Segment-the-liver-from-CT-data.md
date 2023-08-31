@@ -22,5 +22,8 @@ Binary image after erosion
 
 Result of segmentation after labelling
 
-
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/biggest_region.png)
+
+## Comments
+
+Because of the erosions, the segmented liver, by our approach, is just the shrinked version of the whole liver. The result can be improved by sophisticated method of segmentation like [SUBSURF]() or [GSUBSURF]()   
