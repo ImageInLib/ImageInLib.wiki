@@ -5,3 +5,5 @@ Our approach to segment the liver in CT data can be achieved in a few steps :
 * Apply threshold on the input image to have binary image
 * Apply [erosion](https://github.com/ImageInLib/ImageInLib/wiki/Morphological-filters-(changes)) on the binary image in order to have several non connected regions
 * Apply [labelling](https://github.com/ImageInLib/ImageInLib/wiki/Connected-component-Labelling) on binary image to find the largest volume which is the liver
+
+## Example of segmentation of the liver by our approach 
