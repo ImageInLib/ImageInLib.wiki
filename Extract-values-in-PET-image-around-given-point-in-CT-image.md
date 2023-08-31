@@ -4,6 +4,14 @@ As part of the [INFLANET](https://www.inflanet.eu) project, we want to assess on
 ## How to get statistics in PET image from given point
 
 ```c
+Statistics getStatisticsPET(Image_Data imageData, Point3D point, dataType radius);
+```
+
+* imageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
+* point - the given point in real world coordinates system
+* [datatype]() radius : radius of region in interest where we will extract values
+
+```c
 #include "common_function.h" // Required!
 #include "imageInterpolation.h"// Required!
 
