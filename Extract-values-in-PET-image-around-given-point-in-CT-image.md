@@ -3,6 +3,22 @@ As part of the [INFLANET](https://www.inflanet.eu) project, we want to assess on
 
 ## How to get statistics in PET image from given point
 
+```c
+#include "common_function.h" // Required!
+#include "imageInterpolation.h"// Required!
+
+int main()
+{
+	// Preparation of input
+	//.....
+        // Calls function to load the image (patient CT image)
+        getStatisticsPET(imageData, point, radius);
+	// store Results or use them in another function
+
+	return 0;
+}
+```
+
 
 ## References ##
 
