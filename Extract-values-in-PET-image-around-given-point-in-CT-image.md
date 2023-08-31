@@ -11,7 +11,7 @@ Statistics getStatisticsPET(Image_Data imageData, Point3D point, dataType radius
 * [Point3D]() point - the given point in real world coordinates system
 * [datatype](https://github.com/ImageInLib/ImageInLib/wiki/dataType) radius : radius of region in interest where we will extract values
 
-Read more about [Statistics](https://github.com/ImageInLib/ImageInLib/wiki/dataType).
+Read more about [Statistics](https://github.com/ImageInLib/ImageInLib/wiki/Statistics).
 
 ```c
 #include "common_function.h" // Required!
