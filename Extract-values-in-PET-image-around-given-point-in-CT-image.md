@@ -8,7 +8,7 @@ Statistics getStatisticsPET(Image_Data imageData, Point3D point, dataType radius
 ```
 
 * imageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
-* point - the given point in real world coordinates system
+* [Point3D]() point - the given point in real world coordinates system
 * [datatype](https://github.com/ImageInLib/ImageInLib/wiki/dataType) radius : radius of region in interest where we will extract values
 
 ```c
