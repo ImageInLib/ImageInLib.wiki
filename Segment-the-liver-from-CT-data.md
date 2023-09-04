@@ -26,4 +26,4 @@ Result of segmentation after labelling
 
 ## Comments
 
-Because of the erosions, the segmented liver, by our approach, is just the shrinked version of the whole liver. The result can be improved by sophisticated method of segmentation like [SUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation) or [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)   
+Because of the erosions, the segmented liver, by our approach, is a shrink version of the whole liver. The result can be improved by sophisticated segmentation method like [SUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation) or [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)   
