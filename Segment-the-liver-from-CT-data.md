@@ -24,6 +24,16 @@ Result of segmentation after labelling
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_labelling.png)
 
+Segmented liver by our approach (3D view) and patient thorax (3D view) 
+
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/patient_liver.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_liver_3d.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_and_patient_liver.png)
+
 ## Comments
 
 Because of the erosions, the segmented liver, by our approach, is a shrink version of the whole liver. The result can be improved by sophisticated segmentation method like [SUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation) or [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)   
+
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/patient_liver.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/improved_by_gsubsurf.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/improved_and_patient_liver.png)
