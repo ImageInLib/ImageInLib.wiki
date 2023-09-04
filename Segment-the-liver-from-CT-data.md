@@ -10,19 +10,19 @@ Our approach to segment the liver in CT data can be achieved in a few steps :
 
 2D Slice with the liver
 
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/patient_image.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_gray_scale.png)
 
 Binary image of the input image
 
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/binary.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_threshold.png)
 
 Binary image after erosion
 
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/after_erosion.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_erosion.png)
 
 Result of segmentation after labelling
 
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/biggest_region.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_labelling.png)
 
 ## Comments
 
