@@ -47,3 +47,5 @@ Segmentation result improved by [GSUBSURF](https://github.com/ImageInLib/ImageIn
 3D view of our improved segmentation result and patient thorax
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/improved_and_patient_liver.png)
+
+## How to find the center of gravity of the segmented liver
