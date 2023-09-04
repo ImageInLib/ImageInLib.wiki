@@ -53,7 +53,11 @@ int main()
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_gray_scale.png)
 
-Distance map of the initial 2D slice
+2D Slice showing small circle around the found point inside the liver
  
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/Liver4.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/point_inside_gray_scale.png)
+
+3D view of small ball around the found point inside the liver
+ 
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/ball_view2.png)
 
