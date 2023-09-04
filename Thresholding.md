@@ -1,6 +1,6 @@
 Image thresholding is a simple form of image segmentation. It is a way to create a binary image from a grayscale or full-color image. This is typically done in order to separate "object" or foreground pixels from background pixels in image processing. 
 
-Threshold can be performed in several way :
+Threshold can be performed in several ways :
 
 * manual : one threshold value or threshold value difined by range (usually two values)
 * automatic : by approach like the OTSU's method we can separate background and foreground pixels in given image 
@@ -26,6 +26,7 @@ int main()
    	// Preparation of containers
    	// ...
         thresholding3dFunctionN(image3DPtr, length, width, height, thres_min, thres_max, backGround, forGround);
+        // Save the result or use it in another function
    	// ...
    	return EXIT_SUCCESS;
 }
