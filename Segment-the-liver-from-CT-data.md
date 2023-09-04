@@ -28,7 +28,7 @@ Result of segmentation after labelling
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_liver_3d.png)
 
-.......
+3D view of the thorax in patient CT image
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/patient_liver.png)
 
