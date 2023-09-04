@@ -51,7 +51,7 @@ int main()
 
 2D Slice of CT data showing large surface of the Liver
 
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/Liver3.png)
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_gray_scale.png)
 
 Distance map of the initial 2D slice
  
