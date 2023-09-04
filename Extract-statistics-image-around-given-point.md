@@ -1,10 +1,10 @@
 The Liver is the largest solid internal organ in the body. Liver segmentation is crucial for several reasons like assistance in the diagnosis of diseases or assessing therapy response.
 As part of the [INFLANET](https://www.inflanet.eu) project, we want to assess on [vasculitis](https://www.nhs.uk/conditions/vasculitis/). The current approach is time consuming and results are based on human vision. Our investigation is dedicated to automatize the diagnosis in order to make it faster with less human interactions. To implement the current approach [1](https://doi.org/10.1007/s00259-018-3973-8), we need to extract values around the liver center of gravity in PET image.
 
-## How to get statistics in PET image from given point
+## How to get statistics image from given point
 
 ```c
-Statistics getStatisticsPET(Image_Data imageData, Point3D point, dataType radius);
+Statistics getStatistics(Image_Data imageData, Point3D point, dataType radius);
 ```
 
 * imageData – the input [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) that contains the input image to be filtered
