@@ -24,10 +24,16 @@ Result of segmentation after labelling
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/liver_labelling.png)
 
-Segmented liver by our approach (3D view) and patient thorax (3D view) 
+3D view of the segmentation result by our approach 
+
+![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_liver_3d.png)
+
+.......
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/patient_liver.png)
-![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_liver_3d.png)
+
+.........
+
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/segmented_and_patient_liver.png)
 
 ## Comments
