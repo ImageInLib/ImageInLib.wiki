@@ -74,6 +74,6 @@ int main()
 }
 ```
 
-3D view, of segmented liver(gray) by our [approach](), improved segment(red) by [SUBSURF](), purple ball is the point found when we [locate](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image) the liver, the green ball is the centroid the segmented liver by our [approach]() and the red ball the centroid is centroid of the improved segment by [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)
+3D view, of segmented liver(gray) by our [approach](), improved segment(red) by [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation). The purple ball is the point found when we [locate](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image) the liver, the green ball is the centroid of the segmented liver by our [approach]() and the red ball is the centroid of the improved segment by [GSUBSURF](https://github.com/ImageInLib/ImageInLib/wiki/Image%20Segmentation)
 
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/centroid_and_segment.png)
