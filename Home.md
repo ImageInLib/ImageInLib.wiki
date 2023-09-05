@@ -27,7 +27,7 @@ All the implementations are for **3D data** and uses the **C/C++** language. To 
 * [Locate the Liver in Patient CT image](https://github.com/ImageInLib/ImageInLib/wiki/Locate-the-liver-in-CT-image)
 * [Segment the liver in Patient CT image by threshold, morphological operation and Labelling](https://github.com/ImageInLib/ImageInLib/wiki/Segment-the-liver-from-CT-data)
 * [Extract statistics in image around given point](https://github.com/ImageInLib/ImageInLib/wiki/Extract-statistics-image-around-given-point)
-
+* [Find the centroid of binary image](https://github.com/ImageInLib/ImageInLib/wiki/Find-the-centroid-of-binary-image)
 ### How To Use
 
 To use this library, you must have an **existing C/C++ solution!**
