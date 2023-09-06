@@ -14,5 +14,7 @@ typedef struct
 	dataType h; // Grid size
 	dataType omega_c; // relaxation parameter in SOR implementation using Gauss-Seidel
 	dataType gauss_seidelTolerance; // acceptable tolerance for Gauss-Seidel iterations
+        dataType coef_conv; // convection coefficient in gsubsurf
+        dataType coef_dif; // diffusion coefficient in gsubsurf
 } Segmentation_Parameters;
 ```
