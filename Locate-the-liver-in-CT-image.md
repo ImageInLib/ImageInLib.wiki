@@ -64,5 +64,5 @@ int main()
 
 ## References ##
 
-1. Bandiera, S., Pfeffer, S., Baumert, T.F., and Zeisel, M. B.,  **mir-122-a key factor and therapeutic target in liver disease.** Journal of hepatology, 62(2):448–457.
+1. Bandiera, S., Pfeffer, S., Baumert, T.F., and Zeisel, M. B., **mir-122-a key factor and therapeutic target in liver disease.** Journal of hepatology, 62(2):448–457.
 
