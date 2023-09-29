@@ -1,4 +1,4 @@
-The Liver is the largest solid internal organ in the body. It is involved with almost all of the biochemical pathways in human body. Liver segmentation is crucial for several reasons like assistance in the diagnosis of diseases or assessing therapy response. As part of the [INFLANET](https://inflanet.eu/) project, we are segmenting the Liver in order to assess on the vasculitis. Most of the segmentation approaches need a seed to be implemented. Here we are explaining how, from patient CT image [DICOM](https://en.wikipedia.org/wiki/DICOM) we can locate the Liver and define seed for segmentation.
+The Liver is the largest solid internal organ in the body[1]. It is involved with almost all of the biochemical pathways in human body. Liver segmentation is crucial for several reasons like assistance in the diagnosis of diseases or assessing therapy response. As part of the [INFLANET](https://inflanet.eu/) project, we are segmenting the Liver in order to assess on the vasculitis. Most of the segmentation approaches need a seed to be implemented. Here we are explaining how, from patient CT image [DICOM](https://en.wikipedia.org/wiki/DICOM) we can locate the Liver and define seed for segmentation.
 
 To locate the Liver from CT data we performed the following steps : 
 
@@ -60,4 +60,9 @@ int main()
 3D view of small ball around the found point inside the liver
  
 ![](https://github.com/ImageInLib/ImageInLib/blob/master/ImageInLib/ImageInLib/data/ball_view2.png)
+
+
+## References ##
+
+1. Bandiera, S., Pfeffer, S., Baumert, T.F., and Zeisel, M. B.,  ** mir-122-a key factor and therapeutic target in liver disease.** Journal of hepatology, 62(2):448–457.
 
