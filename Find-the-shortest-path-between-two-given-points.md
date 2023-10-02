@@ -1,0 +1,1 @@
+The segmentation of the aorta is crucial for several reasons
