@@ -7,7 +7,7 @@ To find the shortest path connecting two given points inside the aorta, the foll
 * Fast marching (front propagation from the point at the end of the descending aorta)  
 * Back propagation (steepest descend gradient) from the point in the aorta root.
 
-## How to extract image data from DICOM files with ImageJ ##
+## How to select the seed points ##
 
 
 
