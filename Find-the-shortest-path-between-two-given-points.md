@@ -1,4 +1,4 @@
-The segmentation of the aorta is crucial for several reasons. Our approach to segment the aorta is based on minimal path between two given points inside the aorta. Here we are describing our method to find the minimal path which is based on the work of Deschamps and Cohen L. [] :
+The aorta is the body's main artery.  The segmentation of the aorta is crucial for several reasons. Depending on imaging modality (MRI, CT), several approaches have been proposed by different researchers. Our approach to segment the aorta is based on minimal path between two given points inside the aorta. Here we are describing our method to find the minimal path which is based on the work of Deschamps and Cohen L. [] :
 
 
 To find the shortest path connecting two given points inside the aorta, the following steps are performed: 
