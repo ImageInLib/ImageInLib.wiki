@@ -7,7 +7,7 @@ The Fast Marching method is a computationnal technique for tracking propagating 
 bool fastMarching3D_N(dataType** imageDataPtr, dataType** distanceFuncPtr, dataType** potentialFuncPtr, const size_t length, const size_t width, const size_t height, Point3D seedPoint);
 ```
 
-* imageDataPtr – pointer for the input image (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
+* imageDataPtr – pointer for the input image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
 * distanceFuncPtr - pointer to hold the action field
 * potentialFuncPtr - pointer to hold the speed.
 * length, width, height : image dimensions
