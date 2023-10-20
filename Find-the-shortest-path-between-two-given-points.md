@@ -8,7 +8,7 @@ To find the shortest path connecting two given points inside the aorta, the foll
 * Back propagation (steepest descend gradient) from the second point.
 
 ## How to select the seed points ##
-
+For our purpose, It will be good to select the initial point in the abdominal aorta close to the pelvis. The second point should be taken in the descending aorta close to the aortic root.
 ## How to compute action map by fast marching
 
 ## How to get path connecting two given points
