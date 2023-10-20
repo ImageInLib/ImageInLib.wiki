@@ -10,7 +10,7 @@ To find the shortest path connecting two given points inside the aorta, the foll
 ## How to select the seed points ##
 For our purpose, It will be good to select the initial point in the abdominal aorta close to the pelvis. The second point should be taken in the descending aorta close to the aortic root.
 ## How to compute action map by fast marching
-
+See the page about [front propagation]()
 ## How to get path connecting two given points
 
 ## References ##
