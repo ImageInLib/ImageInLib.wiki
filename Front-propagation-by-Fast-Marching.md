@@ -1,0 +1,1 @@
+The Fast Marching method is a computationnal technique for tracking propagating interfaces. It was introduced in [1](https://www.sciencedirect.com/science/article/abs/pii/S0021999185710984?via%3Dihub) and  used for solving the stationnary level set equation : 
