@@ -28,4 +28,4 @@ int main()
 
 ## References ##
 
-1. Thomas Deschamps and Laurent Cohen, Minimal Paths in 3D Images and Application to Virtual Endoscopy, Computer Vision - ECCV 2000, pp543-557.
+1. Thomas Deschamps and Laurent Cohen, Minimal Paths in 3D Images and Application to Virtual Endoscopy, n: Vernon, D. (eds) Computer Vision — ECCV 2000. ECCV 2000. Lecture Notes in Computer Science, vol 1843. Springer, Berlin, Heidelberg. https://doi.org/10.1007/3-540-45053-X_35
