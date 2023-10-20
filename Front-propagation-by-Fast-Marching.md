@@ -8,8 +8,8 @@ bool fastMarching3D_N(dataType** imageDataPtr, dataType** distanceFuncPtr, dataT
 ```
 
 * imageDataPtr – pointer for the input image (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
-* distanceFuncPtr - pointer to hold the action field
-* potentialFuncPtr - pointer to hold the speed.
+* distanceFuncPtr - pointer to hold the action field (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
+* potentialFuncPtr - pointer to hold the speed. (defined as [dataType](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
 * length, width, height : image dimensions
 * seedPoint : the propagation starting point 
 
