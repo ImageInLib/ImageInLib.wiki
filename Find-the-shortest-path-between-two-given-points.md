@@ -12,7 +12,7 @@ For our purpose, It will be good to select the initial point in the abdominal ao
 ## How to compute action map by fast marching
 See the page about [front propagation](https://github.com/ImageInLib/ImageInLib/wiki/Front-propagation-by-Fast-Marching)
 ## How to get path connecting two given points
-
+See the page about [minimal path](https://github.com/ImageInLib/ImageInLib/wiki/Minimal-path-by-back%E2%80%90propagation)
 ## References ##
 
 1. Thomas Deschamp, Laurent Cohen, Fast extraction of minimal paths in 3D images and applications to virtual endoscopy, Medical Image Analysis., 5 (2001), , 281-299.
