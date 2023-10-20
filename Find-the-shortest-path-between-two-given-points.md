@@ -1,4 +1,4 @@
-The aorta is the body's main artery that carry blood out of the heart.  The segmentation of the aorta is crucial for several reasons. Depending on imaging modality (MRI, CT), several approaches have been proposed by different researchers. Our approach to segment the aorta is based on minimal path between two given points inside the aorta. Here we are describing our method to find the minimal path which is based on the work of Deschamps and Cohen L. [] :
+The aorta is the body's main artery that carry blood out of the heart.  The segmentation of the aorta is crucial for several reasons. Depending on imaging modality (MRI, CT, Angiography), several approaches have been proposed by different researchers [2](https://arxiv.org/pdf/2108.02998.pdf). Our approach to segment the aorta is based on minimal path between two given points inside the aorta. Here we are describing our method to find the minimal path which is based on the work of Deschamps and Cohen L. [] :
 
 
 To find the shortest path connecting two given points inside the aorta, the following steps are performed: 
@@ -11,11 +11,9 @@ To find the shortest path connecting two given points inside the aorta, the foll
 
 ## References ##
 
-1. Y. G. Chen, Y. Giga, and S. Goto Uniqueness and existence of viscosity solutions of generalized mean curvature flow equations, J. Differential Geom., Volume 33, Number 3 (1991), 749-786.
-2. A.Sarti, R.Malladi, J.A.Sethian, Subjective Surfaces: A Method for Completing Missing Boundaries, PNAS, Vol. 12, Num. 97, pp. 6258-6263, 2000
-3. K.Mikula, N.Peyrieras, M.Remesikova, A.Sarti, 3D embryogenesis image segmentation by the generalized subjective surface method using the finite volume technique, in Finite Volumes for Complex Applications V: Problems and Perspectives (Eds. R.Eymard, J.M.Herard), ISTE and WILEY, London, 2008, pp. 585-592
-4. S.Corsaro, K.Mikula, A.Sarti, F.Sgallari, Semi-implicit co-volume method in 3D image segmentation, SIAM Journal on Scientific Computing, Vol. 28, No. 6 (2006) pp. 2248-2265
-5. K.Mikula, M.Remesikova, Finite volume schemes for the generalized subjective surface equation in image segmentation, Kybernetika, Vol. 45, No. 4 (2009) pp. 646-656
+1. Thomas Deschamp, Laurent Cohen, Fast extraction of minimal paths in 3D images and applications to virtual endoscopy, Medical Image Analysis., 5 (2001), , 281-299.
+2. Yuan Jin et al., AI-based Aortic Tree Segmentation for Cardiovascular Diseases Treatment : Status Quo, arXiv:2018.02998v2[eess.IV] 2023
+
 
 
 
