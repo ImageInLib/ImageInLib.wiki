@@ -7,20 +7,22 @@ The Fast Marching method is a computationnal technique for tracking propagating 
 bool fastMarching3D_N(dataType** imageDataPtr, dataType** distanceFuncPtr, dataType** potentialFuncPtr, const size_t length, const size_t width, const size_t height, Point3D seedPoint);
 ```
 
-* src_image – the input image structure that will be interpolated (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure) )
-* dest_image - the interpolated image structure (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/Image_Data-structure))
-* method - interpolation method (defined as [interpolationMethod](https://github.com/ImageInLib/ImageInLib/wiki/InterpolationMethod))
+* imageDataPtr – pointer for the input image (defined as [Image_Data](https://github.com/ImageInLib/ImageInLib/wiki/dataType) )
+* distanceFuncPtr - pointer to hold the action field
+* potentialFuncPtr - pointer to hold the speed.
+* length, width, height : image dimensions
+* seedPoint : the propagation starting point 
 
 To call the image interpolation function, pass the inputs to the function as shown below:
 
 ```c
-#include "imageInterpolation.h" // Required!
+#include "distanceForPathFinding.h" // Required!
  
 int main()
 {
    	// Preparation of containers
    	// ...
-        imageInterpolation3D(src_image, dest_image, method);
+        fastMarching3D_N(imageDataPtr, distanceFuncPtr, potentialFuncPtr, length, width, height, seedPoint);
    	// ...
    	return EXIT_SUCCESS;
 }
