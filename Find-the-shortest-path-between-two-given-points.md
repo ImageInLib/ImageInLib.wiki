@@ -3,11 +3,15 @@ The aorta is the body's main artery that carry blood out of the heart.  The segm
 
 To find the shortest path connecting two given points inside the aorta, the following steps are performed: 
 
-* Find manually one in the aorta root and one point at the end of the descending aorta 
-* Fast marching (front propagation from the point at the end of the descending aorta)  
-* Back propagation (steepest descend gradient) from the point in the aorta root.
+* Define two points inside the aorta
+* Fast marching (front propagation from one point)  
+* Back propagation (steepest descend gradient) from the second point.
 
 ## How to select the seed points ##
+
+## How to compute action map by fast marching
+
+## How to get path connecting two given points
 
 ## References ##
 
