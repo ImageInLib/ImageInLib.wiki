@@ -1,7 +1,6 @@
-Steepest descent gradient
+The action computed by fast marching is similar to convex in the sense that its only local minimum is the global minimum found at the front propagation start point p0, where U(p0) = 0. The gradient of U is orthogonal to the propagating front since these are its level sets. Therefore, the minimal action path between any point p and the start point p0 is found by sliding back the map U until it converges to p0. For how work, we are using steepest descent gradient. 
 
-## How to compute action field by fast marching
-
+## How to find minimal path between two points by steepest descent gradient
 
 ```c
 bool shortestPath3d(dataType** distanceFuncPtr, dataType** resultedPath, const size_t length, const size_t width, const size_t height, dataType h, Point3D* seedPoints);
