@@ -1,4 +1,4 @@
-The action computed by fast marching is similar to convex in the sense that its only local minimum is the global minimum found at the front propagation start point p0, where U(p0) = 0. The gradient of U is orthogonal to the propagating front since these are its level sets. Therefore, the minimal action path between any point p and the start point p0 is found by sliding back the map U until it converges to p0. For how work, we are using steepest descent gradient.[1](https://www.ceremade.dauphine.fr/~cohen/mypapers/deschamps_eccv00.pdf)
+The action computed by fast marching is similar to convex in the sense that its only local minimum is the global minimum found at the front propagation start point p0, where U(p0) = 0. The gradient of U is orthogonal to the propagating front since these are its level sets. Therefore, the minimal action path between any point p and the start point p0 is found by sliding back the map U until it converges to p0. For how work, we are using steepest descent gradient.[1](https://doi.org/10.1007/3-540-45053-X_35)
 
 ## How to find minimal path between two points by steepest descent gradient
 
