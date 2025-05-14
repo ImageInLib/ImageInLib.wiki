@@ -18,7 +18,7 @@ The following image processing techniques have been implemented in the library:
 * [Connected-component Labelling](https://github.com/ImageInLib/ImageInLib/wiki/Connected-component-Labelling)
 * [Image interpolation](https://github.com/ImageInLib/ImageInLib/wiki/Image-interpolation)
 * [Morphological filters (changes)](https://github.com/ImageInLib/ImageInLib/wiki/Morphological-filters-(changes))
-* [Move 3D curve in vector field]()
+* [Move 3D curve in vector field](https://github.com/ImageInLib/ImageInLib/wiki/Move-3D-curve-in-vector-field)
 
 We also have a **[VTK Library](https://github.com/ImageInLib/ImageInLib/wiki/VTK-Library)** imaging library which offers support for reading and storing vtk files. Our chosen data format is vtk.
 
