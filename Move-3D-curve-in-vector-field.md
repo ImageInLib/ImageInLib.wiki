@@ -1,1 +1,1 @@
-Move a given initial 3D curve in a vector field
+Curve evolution is used in various scientific fields to move an initial 2D/3D curve to a given position under the influence of a given vector field. In this section, we present a 3D Lagrangian curve evolution to move an initial curve in a vector field.
