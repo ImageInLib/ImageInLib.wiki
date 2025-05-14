@@ -3,5 +3,5 @@ Curve evolution is used in various scientific fields to move an initial 2D/3D cu
 ## How to move a curve in vector field ##
 
 ```c
-bool erosion3dHeighteenNeigbours(dataType** imageDataPtr, const size_t length, const size_t width, const size_t height, dataType foreground, dataType background);
+void segmentImage(void* pInputImageData, void* pSegParameters, void* pfilterParameters, const SegmentationMethod model, unsigned char* outputPathPtr, void* resultSegment);
 ```
