@@ -31,6 +31,7 @@ All the implementations are for **3D data** and uses the **C/C++** language. To 
 * [Find the centroid of binary image](https://github.com/ImageInLib/ImageInLib/wiki/Find-the-centroid-of-binary-image)
 * [Find the shortest path connecting two given points inside the aorta](https://github.com/ImageInLib/ImageInLib/wiki/Find-the-shortest-path-between-two-given-points)
 * [Center a given path in a tubular structure](https://github.com/ImageInLib/ImageInLib/wiki/Center-a-3D-curve-along-the-aorta-in-CT-image-data)
+* [Segment the aorta from a centered path](https://github.com/ImageInLib/ImageInLib/wiki/Segment-the-aorta-shape-based-on-centered-path-in-CT-image-data)
 ### How To Use
 
 To use this library, you must have an **existing C/C++ solution!**
