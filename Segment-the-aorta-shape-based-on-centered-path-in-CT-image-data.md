@@ -1,1 +1,2 @@
 The aorta is the main artery of the human body, which takes oxygen-rich blood from the heart to the other parts.
+Segmenting the aorta from non-enhanced CT data is challenging due to noise, weak or missing edges, low contrast, and closeness to other organs with similar intensity.
