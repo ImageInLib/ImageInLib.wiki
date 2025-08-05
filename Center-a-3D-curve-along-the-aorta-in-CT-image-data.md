@@ -3,4 +3,4 @@ Tubular structure centerline extraction is crucial for various applications, suc
 To center an initial path inside the aorta we need to:
 
 * Extract a path inside the aorta. See the page [extract path](https://github.com/ImageInLib/ImageInLib/wiki/Find-the-shortest-path-between-two-given-points).
-* Move that initial path to the aorta centerline
+* Move that initial path to the aorta centerline (Mode details will be provided soon).
